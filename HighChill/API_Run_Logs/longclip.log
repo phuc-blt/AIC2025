@@ -1,0 +1,738 @@
+[2025-08-08 11:25:12 +0700] [3266204] [INFO] Starting gunicorn 23.0.0
+[2025-08-08 11:25:12 +0700] [3266204] [INFO] Listening at: http://0.0.0.0:8595 (3266204)
+[2025-08-08 11:25:12 +0700] [3266204] [INFO] Using worker: uvicorn.workers.UvicornWorker
+[2025-08-08 11:25:12 +0700] [3266323] [INFO] Booting worker with pid: 3266323
+2025-08-08 11:25:14,727 | INFO | Building the FAISS index...
+2025-08-08 11:25:14,802 | INFO | Detected embedding size: 768
+Adding features to index:   0%|          | 0/363 [00:00<?, ?it/s]Adding features to index:   1%|          | 2/363 [00:00<00:34, 10.40it/s]Adding features to index:   1%|▏         | 5/363 [00:00<00:23, 15.49it/s]Adding features to index:   2%|▏         | 8/363 [00:00<00:20, 17.69it/s]Adding features to index:   3%|▎         | 10/363 [00:00<00:21, 16.79it/s]Adding features to index:   3%|▎         | 12/363 [00:00<00:20, 17.36it/s]Adding features to index:   4%|▍         | 14/363 [00:00<00:19, 17.60it/s]Adding features to index:   5%|▍         | 17/363 [00:01<00:20, 16.51it/s]Adding features to index:   5%|▌         | 19/363 [00:01<00:20, 16.41it/s]Adding features to index:   6%|▌         | 21/363 [00:01<00:21, 16.17it/s]Adding features to index:   6%|▋         | 23/363 [00:01<00:24, 13.97it/s]Adding features to index:   7%|▋         | 25/363 [00:01<00:23, 14.65it/s]Adding features to index:   7%|▋         | 27/363 [00:01<00:29, 11.55it/s]Adding features to index:   8%|▊         | 29/363 [00:01<00:26, 12.83it/s]Adding features to index:   9%|▊         | 31/363 [00:02<00:24, 13.58it/s]Adding features to index:   9%|▉         | 33/363 [00:02<00:22, 14.38it/s]Adding features to index:  10%|▉         | 35/363 [00:02<00:22, 14.30it/s]Adding features to index:  10%|█         | 37/363 [00:02<00:20, 15.61it/s]Adding features to index:  11%|█         | 39/363 [00:02<00:20, 15.69it/s]Adding features to index:  11%|█▏        | 41/363 [00:02<00:27, 11.78it/s]Adding features to index:  12%|█▏        | 43/363 [00:03<00:26, 12.11it/s]Adding features to index:  12%|█▏        | 45/363 [00:03<00:25, 12.37it/s]Adding features to index:  13%|█▎        | 48/363 [00:03<00:25, 12.41it/s]Adding features to index:  14%|█▍        | 50/363 [00:03<00:23, 13.28it/s]Adding features to index:  14%|█▍        | 52/363 [00:03<00:24, 12.45it/s]Adding features to index:  15%|█▍        | 54/363 [00:03<00:25, 12.21it/s]Adding features to index:  15%|█▌        | 56/363 [00:03<00:22, 13.55it/s]Adding features to index:  16%|█▌        | 58/363 [00:04<00:24, 12.68it/s]Adding features to index:  17%|█▋        | 60/363 [00:04<00:23, 12.91it/s]Adding features to index:  17%|█▋        | 62/363 [00:04<00:24, 12.15it/s]Adding features to index:  18%|█▊        | 64/363 [00:04<00:25, 11.90it/s]Adding features to index:  18%|█▊        | 66/363 [00:04<00:24, 11.90it/s]Adding features to index:  19%|█▊        | 68/363 [00:04<00:23, 12.68it/s]Adding features to index:  20%|█▉        | 71/363 [00:05<00:19, 14.81it/s]Adding features to index:  20%|██        | 73/363 [00:05<00:19, 14.95it/s]Adding features to index:  21%|██        | 76/363 [00:05<00:16, 16.94it/s]Adding features to index:  21%|██▏       | 78/363 [00:05<00:18, 15.44it/s]Adding features to index:  22%|██▏       | 80/363 [00:05<00:20, 13.55it/s]Adding features to index:  23%|██▎       | 83/363 [00:05<00:17, 16.05it/s]Adding features to index:  23%|██▎       | 85/363 [00:06<00:17, 15.99it/s]Adding features to index:  24%|██▍       | 87/363 [00:06<00:16, 16.57it/s]Adding features to index:  25%|██▍       | 89/363 [00:06<00:16, 16.44it/s]Adding features to index:  25%|██▌       | 91/363 [00:06<00:16, 16.11it/s]Adding features to index:  26%|██▌       | 93/363 [00:06<00:17, 15.12it/s]Adding features to index:  26%|██▌       | 95/363 [00:06<00:16, 16.01it/s]Adding features to index:  27%|██▋       | 97/363 [00:06<00:16, 15.76it/s]Adding features to index:  27%|██▋       | 99/363 [00:06<00:16, 16.00it/s]Adding features to index:  28%|██▊       | 101/363 [00:07<00:18, 14.20it/s]Adding features to index:  28%|██▊       | 103/363 [00:07<00:20, 12.59it/s]Adding features to index:  29%|██▉       | 106/363 [00:07<00:18, 14.03it/s]Adding features to index:  30%|██▉       | 108/363 [00:07<00:17, 14.84it/s]Adding features to index:  30%|███       | 110/363 [00:07<00:22, 11.05it/s]Adding features to index:  31%|███       | 112/363 [00:07<00:20, 12.15it/s]Adding features to index:  31%|███▏      | 114/363 [00:08<00:20, 12.06it/s]Adding features to index:  32%|███▏      | 116/363 [00:08<00:20, 11.89it/s]Adding features to index:  33%|███▎      | 118/363 [00:08<00:19, 12.33it/s]Adding features to index:  33%|███▎      | 120/363 [00:08<00:17, 13.56it/s]Adding features to index:  34%|███▎      | 122/363 [00:08<00:17, 13.51it/s]Adding features to index:  34%|███▍      | 124/363 [00:08<00:18, 13.07it/s]Adding features to index:  35%|███▍      | 126/363 [00:09<00:18, 13.11it/s]Adding features to index:  35%|███▌      | 128/363 [00:09<00:18, 12.51it/s]Adding features to index:  36%|███▌      | 130/363 [00:09<00:17, 13.06it/s]Adding features to index:  36%|███▋      | 132/363 [00:09<00:16, 13.68it/s]Adding features to index:  37%|███▋      | 134/363 [00:09<00:18, 12.68it/s]Adding features to index:  37%|███▋      | 136/363 [00:09<00:16, 13.99it/s]Adding features to index:  38%|███▊      | 138/363 [00:09<00:17, 12.63it/s]Adding features to index:  39%|███▊      | 140/363 [00:10<00:17, 12.57it/s]Adding features to index:  39%|███▉      | 142/363 [00:10<00:15, 14.00it/s]Adding features to index:  40%|███▉      | 144/363 [00:10<00:16, 13.29it/s]Adding features to index:  40%|████      | 146/363 [00:10<00:16, 13.24it/s]Adding features to index:  41%|████      | 148/363 [00:10<00:14, 14.46it/s]Adding features to index:  41%|████▏     | 150/363 [00:10<00:13, 15.26it/s]Adding features to index:  42%|████▏     | 152/363 [00:10<00:13, 15.68it/s]Adding features to index:  43%|████▎     | 155/363 [00:11<00:18, 11.21it/s]Adding features to index:  43%|████▎     | 157/363 [00:11<00:18, 11.31it/s]Adding features to index:  44%|████▍     | 159/363 [00:11<00:16, 12.49it/s]Adding features to index:  44%|████▍     | 161/363 [00:11<00:18, 11.21it/s]Adding features to index:  45%|████▍     | 163/363 [00:12<00:18, 10.95it/s]Adding features to index:  45%|████▌     | 165/363 [00:12<00:16, 12.13it/s]Adding features to index:  46%|████▌     | 167/363 [00:12<00:16, 11.84it/s]Adding features to index:  47%|████▋     | 169/363 [00:12<00:15, 12.34it/s]Adding features to index:  47%|████▋     | 171/363 [00:12<00:14, 12.89it/s]Adding features to index:  48%|████▊     | 173/363 [00:12<00:14, 12.98it/s]Adding features to index:  48%|████▊     | 175/363 [00:12<00:13, 13.85it/s]Adding features to index:  49%|████▉     | 177/363 [00:13<00:14, 12.72it/s]Adding features to index:  49%|████▉     | 179/363 [00:13<00:14, 13.03it/s]Adding features to index:  50%|████▉     | 181/363 [00:13<00:16, 10.88it/s]Adding features to index:  50%|█████     | 183/363 [00:13<00:15, 11.46it/s]Adding features to index:  51%|█████     | 185/363 [00:13<00:14, 11.89it/s]Adding features to index:  52%|█████▏    | 187/363 [00:13<00:13, 13.02it/s]Adding features to index:  52%|█████▏    | 189/363 [00:14<00:13, 12.51it/s]Adding features to index:  53%|█████▎    | 191/363 [00:14<00:13, 12.66it/s]Adding features to index:  53%|█████▎    | 193/363 [00:14<00:13, 12.90it/s]Adding features to index:  54%|█████▎    | 195/363 [00:14<00:12, 13.29it/s]Adding features to index:  54%|█████▍    | 197/363 [00:14<00:12, 13.35it/s]Adding features to index:  55%|█████▍    | 199/363 [00:14<00:11, 13.70it/s]Adding features to index:  55%|█████▌    | 201/363 [00:14<00:11, 13.53it/s]Adding features to index:  56%|█████▌    | 203/363 [00:15<00:11, 14.13it/s]Adding features to index:  56%|█████▋    | 205/363 [00:15<00:11, 13.64it/s]Adding features to index:  57%|█████▋    | 207/363 [00:15<00:11, 14.18it/s]Adding features to index:  58%|█████▊    | 209/363 [00:15<00:10, 14.71it/s]Adding features to index:  58%|█████▊    | 211/363 [00:15<00:11, 13.74it/s]Adding features to index:  59%|█████▊    | 213/363 [00:15<00:10, 13.68it/s]Adding features to index:  59%|█████▉    | 215/363 [00:15<00:10, 13.63it/s]Adding features to index:  60%|█████▉    | 217/363 [00:16<00:11, 12.92it/s]Adding features to index:  60%|██████    | 219/363 [00:16<00:10, 13.43it/s]Adding features to index:  61%|██████    | 221/363 [00:16<00:10, 13.76it/s]Adding features to index:  61%|██████▏   | 223/363 [00:16<00:11, 12.44it/s]Adding features to index:  62%|██████▏   | 225/363 [00:16<00:13, 10.10it/s]Adding features to index:  63%|██████▎   | 227/363 [00:17<00:12, 10.75it/s]Adding features to index:  63%|██████▎   | 229/363 [00:17<00:11, 11.57it/s]Adding features to index:  64%|██████▎   | 231/363 [00:17<00:11, 11.88it/s]Adding features to index:  64%|██████▍   | 233/363 [00:17<00:10, 12.63it/s]Adding features to index:  65%|██████▍   | 235/363 [00:17<00:09, 13.38it/s]Adding features to index:  65%|██████▌   | 237/363 [00:17<00:08, 14.12it/s]Adding features to index:  66%|██████▌   | 239/363 [00:17<00:09, 12.59it/s]Adding features to index:  66%|██████▋   | 241/363 [00:18<00:11, 10.36it/s]Adding features to index:  67%|██████▋   | 243/363 [00:18<00:10, 11.78it/s]Adding features to index:  67%|██████▋   | 245/363 [00:18<00:09, 11.96it/s]Adding features to index:  68%|██████▊   | 247/363 [00:18<00:09, 12.17it/s]Adding features to index:  69%|██████▊   | 249/363 [00:18<00:09, 11.89it/s]Adding features to index:  69%|██████▉   | 251/363 [00:18<00:09, 11.72it/s]Adding features to index:  70%|██████▉   | 253/363 [00:19<00:08, 12.71it/s]Adding features to index:  70%|███████   | 255/363 [00:19<00:08, 12.09it/s]Adding features to index:  71%|███████   | 257/363 [00:19<00:08, 12.39it/s]Adding features to index:  71%|███████▏  | 259/363 [00:19<00:09, 10.90it/s]Adding features to index:  72%|███████▏  | 261/363 [00:19<00:08, 11.49it/s]Adding features to index:  72%|███████▏  | 263/363 [00:19<00:08, 11.69it/s]Adding features to index:  73%|███████▎  | 265/363 [00:20<00:08, 11.99it/s]Adding features to index:  74%|███████▎  | 267/363 [00:20<00:07, 12.19it/s]Adding features to index:  74%|███████▍  | 269/363 [00:20<00:07, 13.43it/s]Adding features to index:  75%|███████▍  | 271/363 [00:20<00:06, 13.63it/s]Adding features to index:  75%|███████▌  | 273/363 [00:20<00:06, 13.67it/s]Adding features to index:  76%|███████▌  | 275/363 [00:20<00:06, 12.96it/s]Adding features to index:  76%|███████▋  | 277/363 [00:21<00:06, 12.89it/s]Adding features to index:  77%|███████▋  | 279/363 [00:21<00:06, 13.52it/s]Adding features to index:  77%|███████▋  | 281/363 [00:21<00:05, 14.05it/s]Adding features to index:  78%|███████▊  | 283/363 [00:21<00:05, 13.83it/s]Adding features to index:  79%|███████▊  | 285/363 [00:21<00:06, 12.56it/s]Adding features to index:  79%|███████▉  | 287/363 [00:21<00:07,  9.56it/s]Adding features to index:  80%|███████▉  | 289/363 [00:22<00:06, 10.58it/s]Adding features to index:  80%|████████  | 291/363 [00:22<00:06, 11.55it/s]Adding features to index:  81%|████████  | 293/363 [00:22<00:05, 12.73it/s]Adding features to index:  81%|████████▏ | 295/363 [00:22<00:05, 12.67it/s]Adding features to index:  82%|████████▏ | 297/363 [00:22<00:08,  8.06it/s]Adding features to index:  82%|████████▏ | 299/363 [00:23<00:06,  9.49it/s]Adding features to index:  83%|████████▎ | 301/363 [00:23<00:05, 10.47it/s]Adding features to index:  83%|████████▎ | 303/363 [00:23<00:05, 10.97it/s]Adding features to index:  84%|████████▍ | 305/363 [00:23<00:04, 12.05it/s]Adding features to index:  85%|████████▍ | 307/363 [00:23<00:05, 11.04it/s]Adding features to index:  85%|████████▌ | 309/363 [00:23<00:04, 11.83it/s]Adding features to index:  86%|████████▌ | 311/363 [00:24<00:04, 12.41it/s]Adding features to index:  86%|████████▌ | 313/363 [00:24<00:03, 13.26it/s]Adding features to index:  87%|████████▋ | 315/363 [00:24<00:03, 12.96it/s]Adding features to index:  87%|████████▋ | 317/363 [00:24<00:03, 13.21it/s]Adding features to index:  88%|████████▊ | 319/363 [00:24<00:03, 12.32it/s]Adding features to index:  88%|████████▊ | 321/363 [00:24<00:03, 11.53it/s]Adding features to index:  89%|████████▉ | 323/363 [00:25<00:03, 11.76it/s]Adding features to index:  90%|████████▉ | 325/363 [00:25<00:03, 11.63it/s]Adding features to index:  90%|█████████ | 327/363 [00:25<00:02, 12.64it/s]Adding features to index:  91%|█████████ | 329/363 [00:25<00:02, 12.57it/s]Adding features to index:  91%|█████████ | 331/363 [00:25<00:02, 12.18it/s]Adding features to index:  92%|█████████▏| 333/363 [00:25<00:02, 12.74it/s]Adding features to index:  92%|█████████▏| 335/363 [00:25<00:01, 14.04it/s]Adding features to index:  93%|█████████▎| 337/363 [00:26<00:01, 14.11it/s]Adding features to index:  93%|█████████▎| 339/363 [00:26<00:01, 13.75it/s]Adding features to index:  94%|█████████▍| 341/363 [00:26<00:01, 14.51it/s]Adding features to index:  94%|█████████▍| 343/363 [00:26<00:01, 14.26it/s]Adding features to index:  95%|█████████▌| 345/363 [00:26<00:01, 13.45it/s]Adding features to index:  96%|█████████▌| 347/363 [00:26<00:01, 13.50it/s]Adding features to index:  96%|█████████▌| 349/363 [00:27<00:01,  9.78it/s]Adding features to index:  97%|█████████▋| 351/363 [00:27<00:01, 10.51it/s]Adding features to index:  97%|█████████▋| 353/363 [00:27<00:00, 11.00it/s]Adding features to index:  98%|█████████▊| 355/363 [00:27<00:00, 11.30it/s]Adding features to index:  98%|█████████▊| 357/363 [00:27<00:00, 12.60it/s]Adding features to index:  99%|█████████▉| 359/363 [00:27<00:00, 12.27it/s]Adding features to index:  99%|█████████▉| 361/363 [00:28<00:00, 12.10it/s]Adding features to index: 100%|██████████| 363/363 [00:28<00:00, 12.70it/s]Adding features to index: 100%|██████████| 363/363 [00:28<00:00, 12.87it/s]
+[2025-08-08 11:26:26 +0700] [3266323] [INFO] Started server process [3266323]
+[2025-08-08 11:26:26 +0700] [3266323] [INFO] Waiting for application startup.
+[2025-08-08 11:26:26 +0700] [3266323] [INFO] Application startup complete.
+2025-08-08 11:30:17,201 | INFO | Received GET query: {'success': True, 'translated_text': 'Strawberry season'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 11:30:22,162 | INFO | GET /predict took 4.9618s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 11:38:38,598 | INFO | Received GET query: {'success': True, 'translated_text': 'Monkey Play with Red Sock'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 11:38:41,294 | INFO | GET /predict took 2.6966s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:20:13,502 | INFO | Received GET query: {'success': True, 'translated_text': 'Monkey Play with Red Sock'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:20:16,329 | INFO | GET /predict took 2.8284s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:41:31,218 | INFO | Received GET query: {'success': True, 'translated_text': 'Monkey Play with Red Sock'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:41:36,243 | INFO | GET /predict took 5.0260s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:42:18,725 | INFO | Received GET query: {'success': True, 'translated_text': 'Monkey Play with Red Sock'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:42:18,976 | INFO | GET /predict took 0.2507s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:43:09,760 | INFO | Received GET query: {'success': True, 'translated_text': 'Monkey Play with Red Sock'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:43:10,018 | INFO | GET /predict took 0.2586s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:43:33,346 | INFO | Received GET query: {'success': True, 'translated_text': 'The show, the first model came out to wear a red outfit, holding a musical instrument'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:43:37,121 | INFO | GET /predict took 3.7753s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:43:50,160 | INFO | Received GET query: {'success': True, 'translated_text': 'The first model came out to wear a red outfit, holding a musical instrument'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:43:51,918 | INFO | GET /predict took 1.7583s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:43:59,129 | INFO | Received GET query: {'success': True, 'translated_text': 'The first model came out to wear a red outfit, holding a musical instrument'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:43:59,413 | INFO | GET /predict took 0.2852s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:44:36,651 | INFO | Received GET query: {'success': True, 'translated_text': 'The first model came out to wear a red outfit, holding a musical instrument'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:44:36,969 | INFO | GET /predict took 0.3186s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:44:51,831 | INFO | Received GET query: {'success': True, 'translated_text': 'Monkey Play with Red Sock'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:44:52,100 | INFO | GET /predict took 0.2704s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:45:11,446 | INFO | Received GET query: {'success': True, 'translated_text': 'The first model came out to wear a red outfit, holding a musical instrument'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:45:11,717 | INFO | GET /predict took 0.2719s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:45:58,845 | INFO | Received GET query: {'success': True, 'translated_text': 'The first model came out to wear a red outfit, holding the flute'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:46:00,242 | INFO | GET /predict took 1.3971s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:46:19,389 | INFO | Received GET query: {'success': True, 'translated_text': 'Panda drone in heaven'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:46:20,063 | INFO | GET /predict took 0.6749s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:46:40,889 | INFO | Received GET query: {'success': True, 'translated_text': 'Panda, drone in heaven'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:46:41,180 | INFO | GET /predict took 0.2910s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:47:51,385 | INFO | Received GET query: {'success': True, 'translated_text': 'The first model came out to wear a red outfit, holding the flute'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:47:51,762 | INFO | GET /predict took 0.3770s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:48:12,369 | INFO | Received GET query: {'success': True, 'translated_text': 'The red -shirt girl holding the musical instrument went out to show fashion'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:48:13,566 | INFO | GET /predict took 1.1975s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:48:57,452 | INFO | Received GET query: {'success': True, 'translated_text': 'The red shirt girl walked out to hold the musical instrument to perform fashion shows'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:48:58,121 | INFO | GET /predict took 0.6700s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:50:09,171 | INFO | Received GET query: {'success': True, 'translated_text': 'The red shirt girl walked out to hold the musical instrument to perform fashion shows'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:50:09,450 | INFO | GET /predict took 0.2794s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:50:54,417 | INFO | Received GET query: {'success': True, 'translated_text': 'The red shirt girl walked out to hold the instrument out in the fashion show'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:50:54,829 | INFO | GET /predict took 0.4127s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:52:25,922 | INFO | Received GET query: {'success': True, 'translated_text': 'The fashion show, the first model wearing a red outfit, holding a musical instrument'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:52:26,278 | INFO | GET /predict took 0.3562s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:56:06,438 | INFO | Received GET query: {'success': True, 'translated_text': 'The bear face down on the electronic scale'}
+[2025-08-08 13:56:36 +0700] [3266204] [CRITICAL] WORKER TIMEOUT (pid:3266323)
+[2025-08-08 13:56:36 +0700] [3266204] [ERROR] Worker (pid:3266323) was sent code 134!
+[2025-08-08 13:56:36 +0700] [379983] [INFO] Booting worker with pid: 379983
+2025-08-08 13:56:41,268 | INFO | Building the FAISS index...
+2025-08-08 13:56:41,363 | INFO | Detected embedding size: 768
+Adding features to index:   0%|          | 0/363 [00:00<?, ?it/s]Adding features to index:   1%|          | 2/363 [00:00<00:22, 16.33it/s]Adding features to index:   1%|          | 4/363 [00:00<00:42,  8.40it/s]Adding features to index:   2%|▏         | 6/363 [00:00<00:54,  6.56it/s]Adding features to index:   2%|▏         | 7/363 [00:00<00:51,  6.89it/s]Adding features to index:   2%|▏         | 8/363 [00:01<00:48,  7.38it/s]Adding features to index:   2%|▏         | 9/363 [00:01<00:45,  7.84it/s]Adding features to index:   3%|▎         | 10/363 [00:01<00:49,  7.12it/s]Adding features to index:   3%|▎         | 11/363 [00:01<01:13,  4.81it/s]Adding features to index:   3%|▎         | 12/363 [00:01<01:20,  4.35it/s]Adding features to index:   4%|▎         | 13/363 [00:02<01:46,  3.29it/s]Adding features to index:   4%|▍         | 14/363 [00:02<01:38,  3.53it/s]Adding features to index:   4%|▍         | 15/363 [00:03<01:52,  3.08it/s]Adding features to index:   5%|▍         | 17/363 [00:03<01:42,  3.36it/s]Adding features to index:   5%|▌         | 19/363 [00:03<01:16,  4.49it/s]Adding features to index:   6%|▌         | 20/363 [00:04<01:23,  4.12it/s]Adding features to index:   6%|▌         | 21/363 [00:04<01:12,  4.75it/s]Adding features to index:   6%|▌         | 22/363 [00:04<01:31,  3.73it/s]Adding features to index:   6%|▋         | 23/363 [00:04<01:23,  4.09it/s]Adding features to index:   7%|▋         | 24/363 [00:05<01:31,  3.71it/s]Adding features to index:   7%|▋         | 25/363 [00:05<01:42,  3.30it/s]Adding features to index:   7%|▋         | 26/363 [00:05<01:37,  3.45it/s]Adding features to index:   7%|▋         | 27/363 [00:06<01:46,  3.15it/s]Adding features to index:   8%|▊         | 30/363 [00:06<00:53,  6.22it/s]Adding features to index:   9%|▉         | 32/363 [00:06<00:46,  7.12it/s]Adding features to index:  10%|▉         | 35/363 [00:06<00:31, 10.34it/s]Adding features to index:  10%|█         | 37/363 [00:06<00:34,  9.40it/s]Adding features to index:  11%|█         | 39/363 [00:07<00:47,  6.83it/s]Adding features to index:  11%|█▏        | 41/363 [00:07<00:46,  6.92it/s]Adding features to index:  12%|█▏        | 42/363 [00:07<00:45,  7.02it/s]Adding features to index:  12%|█▏        | 43/363 [00:08<00:48,  6.64it/s]Adding features to index:  12%|█▏        | 45/363 [00:08<00:40,  7.79it/s]Adding features to index:  13%|█▎        | 47/363 [00:08<00:35,  8.86it/s]Adding features to index:  13%|█▎        | 49/363 [00:08<00:29, 10.61it/s]Adding features to index:  14%|█▍        | 51/363 [00:08<00:28, 11.01it/s]Adding features to index:  15%|█▍        | 53/363 [00:08<00:27, 11.33it/s]Adding features to index:  15%|█▌        | 55/363 [00:09<00:29, 10.39it/s]Adding features to index:  16%|█▌        | 57/363 [00:09<00:27, 10.97it/s]Adding features to index:  16%|█▋        | 59/363 [00:09<00:31,  9.61it/s]Adding features to index:  17%|█▋        | 61/363 [00:09<00:34,  8.67it/s]Adding features to index:  17%|█▋        | 62/363 [00:09<00:34,  8.84it/s]Adding features to index:  17%|█▋        | 63/363 [00:10<00:42,  7.14it/s]Adding features to index:  18%|█▊        | 64/363 [00:10<00:42,  7.02it/s]Adding features to index:  18%|█▊        | 65/363 [00:10<00:48,  6.12it/s]Adding features to index:  18%|█▊        | 66/363 [00:10<00:49,  6.05it/s]Adding features to index:  18%|█▊        | 67/363 [00:10<00:44,  6.59it/s]Adding features to index:  19%|█▊        | 68/363 [00:10<00:48,  6.03it/s]Adding features to index:  19%|█▉        | 69/363 [00:11<00:58,  5.00it/s]Adding features to index:  19%|█▉        | 70/363 [00:11<00:56,  5.18it/s]Adding features to index:  20%|█▉        | 71/363 [00:11<00:56,  5.13it/s]Adding features to index:  20%|██        | 73/363 [00:12<01:04,  4.50it/s]Adding features to index:  20%|██        | 74/363 [00:12<01:12,  4.00it/s]Adding features to index:  21%|██        | 75/363 [00:12<01:17,  3.71it/s]Adding features to index:  21%|██        | 76/363 [00:13<01:09,  4.10it/s]Adding features to index:  21%|██        | 77/363 [00:13<00:59,  4.84it/s]Adding features to index:  21%|██▏       | 78/363 [00:13<01:04,  4.45it/s]Adding features to index:  22%|██▏       | 79/363 [00:13<01:02,  4.53it/s]Adding features to index:  22%|██▏       | 80/363 [00:13<00:57,  4.88it/s]Adding features to index:  23%|██▎       | 82/363 [00:13<00:40,  6.94it/s]Adding features to index:  23%|██▎       | 83/363 [00:14<00:40,  6.88it/s]Adding features to index:  23%|██▎       | 84/363 [00:14<00:56,  4.97it/s]Adding features to index:  24%|██▎       | 86/363 [00:14<00:46,  5.96it/s]Adding features to index:  24%|██▍       | 87/363 [00:14<00:46,  5.90it/s]Adding features to index:  25%|██▍       | 89/363 [00:14<00:34,  7.85it/s]Adding features to index:  25%|██▌       | 91/363 [00:15<00:27,  9.89it/s]Adding features to index:  26%|██▌       | 93/363 [00:15<00:38,  7.02it/s]Adding features to index:  26%|██▌       | 94/363 [00:15<00:36,  7.43it/s]Adding features to index:  26%|██▋       | 96/363 [00:15<00:31,  8.40it/s]Adding features to index:  27%|██▋       | 98/363 [00:16<00:34,  7.79it/s]Adding features to index:  27%|██▋       | 99/363 [00:16<00:35,  7.49it/s]Adding features to index:  28%|██▊       | 101/363 [00:16<00:35,  7.48it/s]Adding features to index:  28%|██▊       | 103/363 [00:16<00:33,  7.82it/s]Adding features to index:  29%|██▊       | 104/363 [00:16<00:34,  7.54it/s]Adding features to index:  29%|██▉       | 105/363 [00:17<00:47,  5.41it/s]Adding features to index:  29%|██▉       | 106/363 [00:17<00:45,  5.68it/s]Adding features to index:  30%|██▉       | 108/363 [00:17<00:32,  7.92it/s]Adding features to index:  30%|███       | 110/363 [00:17<00:33,  7.51it/s]Adding features to index:  31%|███       | 112/363 [00:17<00:28,  8.67it/s]Adding features to index:  31%|███▏      | 114/363 [00:18<00:25,  9.94it/s]Adding features to index:  32%|███▏      | 116/363 [00:18<00:22, 11.01it/s]Adding features to index:  33%|███▎      | 119/363 [00:18<00:17, 14.05it/s]Adding features to index:  34%|███▎      | 122/363 [00:18<00:16, 14.79it/s]Adding features to index:  34%|███▍      | 124/363 [00:18<00:19, 12.23it/s]Adding features to index:  35%|███▍      | 126/363 [00:19<00:33,  7.05it/s]Adding features to index:  35%|███▌      | 128/363 [00:19<00:35,  6.60it/s]Adding features to index:  36%|███▌      | 129/363 [00:20<00:39,  5.87it/s]Adding features to index:  40%|████      | 146/363 [00:20<00:08, 25.85it/s]Adding features to index:  42%|████▏     | 154/363 [00:20<00:07, 28.66it/s]Adding features to index:  44%|████▍     | 159/363 [00:20<00:07, 27.65it/s]Adding features to index:  47%|████▋     | 171/363 [00:20<00:05, 36.49it/s]Adding features to index:  48%|████▊     | 176/363 [00:20<00:05, 34.38it/s]Adding features to index:  58%|█████▊    | 211/363 [00:21<00:01, 87.23it/s]Adding features to index:  63%|██████▎   | 229/363 [00:21<00:01, 104.60it/s]Adding features to index:  73%|███████▎  | 266/363 [00:21<00:00, 161.54it/s]Adding features to index:  82%|████████▏ | 296/363 [00:21<00:00, 180.91it/s]Adding features to index:  88%|████████▊ | 318/363 [00:22<00:00, 56.97it/s] Adding features to index:  96%|█████████▌| 349/363 [00:22<00:00, 80.41it/s]Adding features to index: 100%|██████████| 363/363 [00:22<00:00, 16.01it/s]
+[2025-08-08 13:57:09 +0700] [379983] [INFO] Started server process [379983]
+[2025-08-08 13:57:09 +0700] [379983] [INFO] Waiting for application startup.
+[2025-08-08 13:57:09 +0700] [379983] [INFO] Application startup complete.
+2025-08-08 13:57:09,870 | INFO | Received GET query: {'success': True, 'translated_text': 'The red -shirt girl came out, holding the instrument in the fashion show'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:57:12,454 | INFO | Received GET query: {'success': True, 'translated_text': 'The bear face down on the electronic scale'}
+2025-08-08 13:57:13,940 | INFO | GET /predict took 4.0709s
+2025-08-08 13:57:13,940 | INFO | GET /predict took 1.4871s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 13:57:52,913 | INFO | Received GET query: {'success': True, 'translated_text': 'The red shirt girl came out, holding the instrument out in the fashion show,'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 13:57:53,221 | INFO | GET /predict took 0.3088s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:01:39,750 | INFO | Received GET query: {'success': True, 'translated_text': 'The big black robot is yellow'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:01:42,531 | INFO | GET /predict took 2.7815s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:04:41,924 | INFO | Received GET query: {'success': True, 'translated_text': 'Red basket has a lot of fish'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:04:43,611 | INFO | GET /predict took 1.6872s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:04:58,429 | INFO | Received GET query: {'success': True, 'translated_text': 'A lot of red baskets have a lot of fish'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:04:58,735 | INFO | GET /predict took 0.3064s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:06:56,977 | INFO | Received GET query: {'success': True, 'translated_text': 'There is 1 person wearing dazzling yellow clothes standing left'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:06:59,776 | INFO | GET /predict took 2.7999s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:07:00,498 | INFO | Received GET query: {'success': True, 'translated_text': 'There is 1 person wearing dazzling yellow clothes on the left'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:07:00,785 | INFO | GET /predict took 0.2880s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:07:11,095 | INFO | Received GET query: {'success': True, 'translated_text': 'There is a person wearing dazzling yellow clothes on the left, flood'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:07:11,507 | INFO | GET /predict took 0.4118s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:07:24,031 | INFO | Received GET query: {'success': True, 'translated_text': 'There is a person wearing a dazzling yellow protective clothing on the left, flood'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:07:24,700 | INFO | GET /predict took 0.6688s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:07:58,198 | INFO | Received GET query: {'success': True, 'translated_text': 'Water flowing soil, there is a person wearing a dazzling yellow protective clothes standing on the left, rain'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:07:59,849 | INFO | GET /predict took 1.6514s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:08:24,958 | INFO | Received GET query: {'success': True, 'translated_text': 'Water flowing soil, there is a person wearing a dazzling yellow protective clothes standing on the left of the screen, flooding'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:08:25,842 | INFO | GET /predict took 0.8847s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:08:52,084 | INFO | Received GET query: {'success': True, 'translated_text': 'row the boat with the car above'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:08:53,087 | INFO | GET /predict took 1.0043s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:09:02,014 | INFO | Received GET query: {'success': True, 'translated_text': 'row with the car above'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:09:03,166 | INFO | GET /predict took 1.1524s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:09:15,878 | INFO | Received GET query: {'success': True, 'translated_text': 'Rowing with the car above, floods'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:09:16,311 | INFO | GET /predict took 0.4330s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:09:39,239 | INFO | Received GET query: {'success': True, 'translated_text': 'Boat with the car above, floods, landsmanship'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:09:39,814 | INFO | GET /predict took 0.5750s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:10:19,044 | INFO | Received GET query: {'success': True, 'translated_text': 'Blue blue motor, red car behind'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:10:19,313 | INFO | GET /predict took 0.2707s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:10:27,269 | INFO | Received GET query: {'success': True, 'translated_text': 'Black and blue motorbike, red motorbike behind'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:10:27,822 | INFO | GET /predict took 0.5534s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:10:43,096 | INFO | Received GET query: {'success': True, 'translated_text': 'Blue green motorbike, red motorbike behind, floods, landslides'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:10:43,297 | INFO | GET /predict took 0.2019s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:11:03,141 | INFO | Received GET query: {'success': True, 'translated_text': 'Blue blue motorbike, red motorbike behind, floods, landslides, cars on boats'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:11:03,352 | INFO | GET /predict took 0.2110s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:12:15,358 | INFO | Received GET query: {'success': True, 'translated_text': '2 doctors are standing next to 1 patient who is lying'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:12:17,215 | INFO | GET /predict took 1.8574s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:14:23,565 | INFO | Received GET query: {'success': True, 'translated_text': '1 large boat and 1 small boat on the sea'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:14:23,946 | INFO | GET /predict took 0.3815s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:14:31,922 | INFO | Received GET query: {'success': True, 'translated_text': '1 large boat and 1 small boat on the Mehico Sea'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:14:32,420 | INFO | GET /predict took 0.4986s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:14:50,966 | INFO | Received GET query: {'success': True, 'translated_text': '1 large boat and 1 small boat on the Mexican Sea'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:14:51,327 | INFO | GET /predict took 0.3622s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:15:20,859 | INFO | Received GET query: {'success': True, 'translated_text': '1 large boat on the left and 1 small right boat on the Mexican Sea'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:15:21,181 | INFO | GET /predict took 0.3229s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:15:57,399 | INFO | Received GET query: {'success': True, 'translated_text': 'A large binocular glasses between the frame'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:15:57,964 | INFO | GET /predict took 0.5652s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:16:03,887 | INFO | Received GET query: {'success': True, 'translated_text': '1 glass with big binoculars between the frame'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:16:04,287 | INFO | GET /predict took 0.4001s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:16:12,546 | INFO | Received GET query: {'success': True, 'translated_text': '1 glass with big binoculars between the boat'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:16:12,960 | INFO | GET /predict took 0.4151s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:16:38,145 | INFO | Received GET query: {'success': True, 'translated_text': 'org boat to'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:16:38,606 | INFO | GET /predict took 0.4620s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:17:13,823 | INFO | Received GET query: {'success': True, 'translated_text': 'Screen Website Ministry of Education and Training'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:17:15,417 | INFO | GET /predict took 1.5946s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:17:24,827 | INFO | Received GET query: {'success': True, 'translated_text': 'Facebook screens of Ministry of Education and Training'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:17:25,480 | INFO | GET /predict took 0.6529s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:18:00,775 | INFO | Received GET query: {'success': True, 'translated_text': 'The book page has a sign'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:18:01,265 | INFO | GET /predict took 0.4904s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:18:10,422 | INFO | Received GET query: {'success': True, 'translated_text': 'The book page has a sign with X to'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:18:10,636 | INFO | GET /predict took 0.2146s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:18:42,308 | INFO | Received GET query: {'detail': 'cô giáo áo đỏ dắt 3 học sinh áo trắng --> No translation was found using the current translator. Try another translator?'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:18:42,940 | INFO | GET /predict took 0.6324s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:18:50,206 | INFO | Received GET query: {'success': True, 'translated_text': 'The teacher wears a red shirt to take 3 students in white'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:18:50,604 | INFO | GET /predict took 0.3990s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:19:10,899 | INFO | Received GET query: {'success': True, 'translated_text': 'The teacher wears a red shirt to lead 3 students with black and white pants'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:19:11,135 | INFO | GET /predict took 0.2360s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:19:22,547 | INFO | Received GET query: {'success': True, 'translated_text': 'The teacher wears a red shirt to lead 3 students with black and white pants in the yard'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:19:22,869 | INFO | GET /predict took 0.3228s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:19:51,918 | INFO | Received GET query: {'success': True, 'translated_text': 'The teacher wears a red shirt to take 3 students with black and white pants outside the door, in the clinic'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:19:52,260 | INFO | GET /predict took 0.3423s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:20:05,894 | INFO | Received GET query: {'success': True, 'translated_text': 'The teacher wears a red shirt to take 3 students with black and white pants, outside the door, in the clinic'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:20:06,168 | INFO | GET /predict took 0.2752s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:20:10,949 | INFO | Received GET query: {'success': True, 'translated_text': 'The teacher wears a red shirt to take 3 white -shirt students, outside the door, in the clinic'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:20:11,200 | INFO | GET /predict took 0.2515s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:22:06,132 | INFO | Received GET query: {'success': True, 'translated_text': 'The man is watering in the middle of the field'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:22:07,073 | INFO | GET /predict took 0.9414s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:23:47,510 | INFO | Received GET query: {'success': True, 'translated_text': 'Santa Claus in a large aquarium, rays'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:23:47,856 | INFO | GET /predict took 0.3469s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:24:34,697 | INFO | Received GET query: {'success': True, 'translated_text': 'The girl in the laboratory, burning'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:24:35,373 | INFO | GET /predict took 0.6767s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:24:56,064 | INFO | Received GET query: {'success': True, 'translated_text': 'The girl in the laboratory, burning, bacteria'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:24:56,405 | INFO | GET /predict took 0.3413s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:25:11,950 | INFO | Received GET query: {'success': True, 'translated_text': 'The girl in the laboratory, burning in a sealed cage, bacteria'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:25:12,504 | INFO | GET /predict took 0.5541s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:26:27,178 | INFO | Received GET query: {'success': True, 'translated_text': 'The forest is full of trees, 1 lump is being burned'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:26:27,686 | INFO | GET /predict took 0.5083s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:26:35,402 | INFO | Received GET query: {'success': True, 'translated_text': 'Forest with trees, 1 black lump is being burned'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:26:35,672 | INFO | GET /predict took 0.2701s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:27:14,451 | INFO | Received GET query: {'success': True, 'translated_text': 'The forest is full of trees, 1 black lump is being burned, 2 soldiers'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:27:14,704 | INFO | GET /predict took 0.2532s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:27:36,582 | INFO | Received GET query: {'success': True, 'translated_text': 'The forest is full of trees, 1 lump of leaf is being burned, 2 soldiers'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:27:36,779 | INFO | GET /predict took 0.1973s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:28:44,168 | INFO | Received GET query: {'success': True, 'translated_text': 'The woman burns in the oil counter'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:28:44,712 | INFO | GET /predict took 0.5444s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:28:58,774 | INFO | Received GET query: {'success': True, 'translated_text': 'The woman interviewed in the oil counter'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:28:59,632 | INFO | GET /predict took 0.8586s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:31:47,298 | INFO | Received GET query: {'success': True, 'translated_text': '2 female students with 1 green mask'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:31:48,291 | INFO | GET /predict took 0.9935s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:31:57,200 | INFO | Received GET query: {'success': True, 'translated_text': '2 female white -shirted female students wearing a green mask'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:31:57,523 | INFO | GET /predict took 0.3238s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:32:18,514 | INFO | Received GET query: {'success': True, 'translated_text': '2 female white shirts, 1 person wearing a blue mask, 1 person is turning back'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:32:18,815 | INFO | GET /predict took 0.3016s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:32:35,534 | INFO | Received GET query: {'success': True, 'translated_text': '2 female white shirts, 1 person wearing a blue mask, 1 person turning away, school'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:32:35,749 | INFO | GET /predict took 0.2154s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:32:51,484 | INFO | Received GET query: {'success': True, 'translated_text': '2 female white -shirted students, 1 person wearing a blue mask, 1 person who was turning away, tied hair, school'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:32:51,699 | INFO | GET /predict took 0.2156s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:33:04,699 | INFO | Received GET query: {'success': True, 'translated_text': '2 white -shirted female students, 1 person wearing a blue mask, 1 person who was turning his back to tie his hair, a school'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:33:04,926 | INFO | GET /predict took 0.2274s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:33:38,776 | INFO | Received GET query: {'success': True, 'translated_text': 'Students stand around the teacher,'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:33:39,027 | INFO | GET /predict took 0.2516s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:33:48,498 | INFO | Received GET query: {'success': True, 'translated_text': 'Students stand around the teacher outside the school yard'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:33:48,782 | INFO | GET /predict took 0.2843s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:33:57,261 | INFO | Received GET query: {'success': True, 'translated_text': '3 students standing around the teacher outside the school yard'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:33:57,730 | INFO | GET /predict took 0.4697s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:34:54,106 | INFO | Received GET query: {'success': True, 'translated_text': 'The red blue and blue train has orange police standing in front'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:34:54,561 | INFO | GET /predict took 0.4554s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:35:08,022 | INFO | Received GET query: {'success': True, 'translated_text': 'The red and blue train has orange police in front, in the evening'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:35:08,222 | INFO | GET /predict took 0.2006s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:35:31,315 | INFO | Received GET query: {'success': True, 'translated_text': 'The red and blue train has orange police in front, in the evening'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:35:31,532 | INFO | GET /predict took 0.2175s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:36:43,040 | INFO | Received GET query: {'success': True, 'translated_text': 'Green ambulance has the word Same'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:36:43,663 | INFO | GET /predict took 0.6236s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:37:14,969 | INFO | Received GET query: {'success': True, 'translated_text': 'Green ambulance has the same word, red -green shirt'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:37:15,198 | INFO | GET /predict took 0.2294s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:37:21,270 | INFO | Received GET query: {'success': True, 'translated_text': 'Green ambulance, red -green shirt'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:37:21,536 | INFO | GET /predict took 0.2668s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:38:43,520 | INFO | Received GET query: {'success': True, 'translated_text': ''}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:38:43,912 | INFO | GET /predict took 0.3919s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:39:33,212 | INFO | Received GET query: {'success': True, 'translated_text': 'Green ambulance, who wears red and red shirt'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:39:34,764 | INFO | GET /predict took 1.5520s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+2025-08-08 14:39:59,288 | INFO | Received GET query: {'success': True, 'translated_text': 'Green ambulance, who wears red and red shirt'}
+/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/longclip_encoder.py:21: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.no_grad(), torch.cuda.amp.autocast():
+2025-08-08 14:39:59,511 | INFO | GET /predict took 0.2233s
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)

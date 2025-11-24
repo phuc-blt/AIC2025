@@ -1,0 +1,86 @@
+<style>
+    img {
+        border: 1px solid #ff0000;
+        /* Gray border */
+        border-radius: 4px;
+        /* Rounded border */
+        padding: 5px;
+        /* Some padding */
+        width: 234px;
+        /* Set a small width */
+    }
+
+    /* Add a hover effect (blue shadow) */
+    img:hover {
+        box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.5);
+        transform: scale(1.5);
+    }
+    .pagination-box {
+        display: inline-block;
+        margin: 0 5px;
+    }
+    .image-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+    .page-link {
+        display: block;
+        padding: 10px;
+        border-radius: 4px;
+        text-decoration: none;
+        color: #333;
+        border: 1px solid #ddd;
+    }
+
+    .page-link:hover {
+        background-color: #f0f0f0;
+    }
+
+    .active-page {
+        background-color: #007bff;
+        color: white;
+        border-color: #007bff;
+    }
+
+    .slider-container {
+        display: flex;
+        align-items: center;
+        margin-top: 10px;
+    }
+
+    .slider {
+        margin: 0 10px;
+        width: 200px;
+    }
+    .hidden-bar {
+        position: fixed;
+        right: -300px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 300px;
+        padding: 15px;
+        background: #f1f1f1;
+        border: 1px solid #ddd;
+        box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+        transition: right 0.5s;
+    }
+
+    .hidden-bar.open {
+        right: 0;
+    }
+
+    .toggle-bar-btn {
+        position: fixed;
+        top: 50%;
+        right: 0;
+        transform: translateY(-50%);
+        background: #007bff;
+        color: white;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+        z-index: 1000;
+    }
+</style>

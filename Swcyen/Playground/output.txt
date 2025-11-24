@@ -1,0 +1,9 @@
+🎨 Detected Colors with Names:
+ 1. RGB(246, 247, 241) — 130207 pixels — Closest name: whitesmoke
+ 2. RGB(146, 65, 52) — 193073 pixels — Closest name: sienna
+ 3. RGB(189, 108, 91) — 102054 pixels — Closest name: indianred
+ 4. RGB(174, 173, 167) — 78759 pixels — Closest name: darkgrey
+ 5. RGB(129, 135, 80) — 97825 pixels — Closest name: dimgrey
+ 6. RGB(82, 37, 31) — 127380 pixels — Closest name: saddlebrown
+ 7. RGB(226, 149, 138) — 79381 pixels — Closest name: darksalmon
+ 8. RGB(236, 203, 203) — 112921 pixels — Closest name: pink

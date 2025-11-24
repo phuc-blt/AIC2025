@@ -1,0 +1,36 @@
+version: "3.8"
+
+services:
+  dres:
+    image: dres-run
+    container_name: dres-test
+    ports:
+      - "8591:8591"
+      - "8592:8592"
+    volumes:
+      - /dataset/AIC2024/original_dataset/:/dres-data/data
+      - /workspace/competitions/AIC_2025/SIU_ChillOut/Swcyen/Random_bullshit_that_i_have_to_do/external:/dres-data/external
+      - /workspace/competitions/AIC_2025/SIU_ChillOut/Swcyen/DRES_sys/config.json:/dres-data/config.json:ro
+      - /workspace/competitions/AIC_2025/SIU_ChillOut/Swcyen/DRES_sys:/dres-data  # mount folder for writeable keystore
+    tty: true
+    stdin_open: true
+    environment:
+      - DRES_HOME=/app/data
+    restart: unless-stopped
+    command: >
+      sh -c "
+        chmod +x /dres-dist/lib/ffmpeg/ffmpeg /dres-dist/lib/ffmpeg/ffprobe &&
+        if [ ! -f /external/keystore.jks ]; then
+          echo 'Generating keystore...';
+          keytool -genkeypair \
+            -alias dres \
+            -keyalg RSA \
+            -keysize 2048 \
+            -keystore keystore.jks \
+            -storepass changeit \
+            -keypass changeit \
+            -validity 365 \
+            -dname \"CN=localhost, OU=Dev, O=Local, L=City, S=State, C=US\";
+        fi
+      "
+

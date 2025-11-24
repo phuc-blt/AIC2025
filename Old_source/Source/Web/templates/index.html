@@ -1,0 +1,422 @@
+<!doctype html>
+<html>
+
+<head>
+    <base href="/api_chillout_3/">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous">
+    </script>
+</head>
+
+<style>
+    img {
+        border: 1px solid #ff0000;
+        /* Gray border */
+        border-radius: 4px;
+        /* Rounded border */
+        padding: 5px;
+        /* Some padding */
+        width: 234px;
+        /* Set a small width */
+    }
+
+    /* Add a hover effect (blue shadow) */
+    img:hover {
+        box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.5);
+        transform: scale(1.5);
+    }
+    .pagination-box {
+        display: inline-block;
+        margin: 0 5px;
+    }
+    .image-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+    .page-link {
+        display: block;
+        padding: 10px;
+        border-radius: 4px;
+        text-decoration: none;
+        color: #333;
+        border: 1px solid #ddd;
+    }
+
+    .page-link:hover {
+        background-color: #f0f0f0;
+    }
+
+    .active-page {
+        background-color: #007bff;
+        color: white;
+        border-color: #007bff;
+    }
+
+    .slider-container {
+        display: flex;
+        align-items: center;
+        margin-top: 10px;
+    }
+
+    .slider {
+        margin: 0 10px;
+        width: 200px;
+    }
+    .hidden-bar {
+        position: fixed;
+        right: -300px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 300px;
+        padding: 15px;
+        background: #f1f1f1;
+        border: 1px solid #ddd;
+        box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+        transition: right 0.5s;
+    }
+
+    .hidden-bar.open {
+        right: 0;
+    }
+
+    .toggle-bar-btn {
+        position: fixed;
+        top: 50%;
+        right: 0;
+        transform: translateY(-50%);
+        background: #007bff;
+        color: white;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+        z-index: 1000;
+    }
+</style>
+
+<body>
+    <button class="toggle-bar-btn" onclick="toggleHiddenBar()">&#9776;</button>
+    <div class="hidden-bar" id="hiddenBar">
+        <h5>Session and Evaluation Information</h5>
+        <input type="text" id="sessionIDInput" class="form-control mb-2" placeholder="Session ID">
+        <input type="text" id="evaluationIDInput" class="form-control mb-2" placeholder="Evaluation ID">
+        <button class="w3-btn w3-white w3-border w3-border-red w3-text-red mt-2" onclick="submitAPI('QA')">Submit QA</button>
+        <button class="w3-btn w3-white w3-border w3-border-red w3-text-red mt-2" onclick="submitAPI('KIS')">Submit KIS</button>
+    </div>
+
+    <div id="Text_search" class="">
+        <form method="POST" action="/predict" id="searchForm">
+            <input class="" name="text" id="query_table" type="text"
+                placeholder="Enter your queries..." style="width: 700px;" />
+            <input class="" name="model" id="Laion" type="radio" value="Laion" checked>
+            <label for="Laion">Laion</label>
+            <input class="" name="model" id="DFN5B" type="radio" value="DFN5B">
+            <label for="DFN5B">DFN5B</label>
+            <input class="" name="model" id="SigLIP" type="radio" value="SigLIP">
+            <label for="SigLIP">SigLIP</label>
+            <input class="" name="model" id="Combine" type="radio" value="Combine" >
+            <label for="Combine">Combine</label> 
+            <input class="" name="temporal" id="temporal" type="checkbox" value="1" >
+            <label for="temporal">Temporal</label>
+            <input class="" name="trans" id="trans" type="checkbox" value="1">
+            <label for="trans">Translation</label>
+            <input class="" name="summary" id="summary" type="checkbox" value="1">
+            <label for="summary">Summary</label>
+            <input class="" name="search_chung" id="search_chung" type="checkbox" value="1" >
+            <label for="search_chung">Search chung</label>
+            <button class="w3-btn w3-white w3-border w3-border-red w3-text-red w3-small" type="submit" id="submit">Submit</button>
+        </form>
+
+        <!-- Slider for image size -->
+        <div class="slider-container">
+            <label for="imageSizeSlider">Adjust Image Size:</label>
+            <input type="range" id="imageSizeSlider" min="100" max="1000" value="234" class="slider">
+            <span id="sliderValue">234px</span>
+        </div>
+
+        <div class="d-flex mt-3 align-items-center">
+            <!-- Video name input -->
+            <input type="text" id="videoNameInput" class="form-control"  placeholder="Enter video name">
+
+            <!-- Frame number input -->
+            <input type="text" id="frameInput" class="form-control"  placeholder="Enter frame number">
+
+            <!-- QA Answer input (optional) -->
+            <input type="text" id="qaAnswer" class="form-control" placeholder="Enter QA Answer (optional)">
+
+            <!-- Status box -->
+            <input type="text" id="statusBox" class="form-control status-box" readonly placeholder="STATUS">
+            <button class="w3-btn w3-white w3-border w3-border-red w3-text-red" onclick="submitAPI()">Send Data</button>
+        </div>          
+    </div>
+
+<!-- image -->
+<div class="image-container">
+    {% if query_path %}
+    <img src="{{ query_path }}" width="150px">
+    {% endif %}
+    {% for f, id, start in files %}
+    <div class="thumbnail" style="float: left;">
+        <img class="w3-image big-img" id="{{id}}" src="{{ url_for('download_file', filename=f) }}" height="300px" value="1">
+    </div>
+    {% endfor %}
+</div>
+
+<!-- Video Modal -->
+<div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="videoModalLabel">Video Preview</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <video id="videoPlayer" class="w-100" controls>
+                    <source id="videoSource" src="" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <!-- Add playback speed control -->
+                <div class="mt-3">
+                    <label for="playbackSpeedSelect">Playback Speed:</label>
+                    <select id="playbackSpeedSelect" class="form-select" style="width: auto; display: inline-block;">
+                        <option value="0.25">0.25x</option>
+                        <option value="0.5">0.5x</option>
+                        <option value="0.75">0.75x</option>
+                        <option value="1" selected>1x</option>
+                        <option value="1.25">1.25x</option>
+                        <option value="1.5">1.5x</option>
+                        <option value="1.75">1.75x</option>
+                        <option value="2">2x</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+// Global IDs
+// Get session and evaluation IDs dynamically
+function getSessionID() {
+    return document.getElementById("sessionIDInput").value;
+}
+
+function getEvaluationIDValue() {
+    return document.getElementById("evaluationIDInput").value;
+}
+
+// Apply IDs on load
+document.addEventListener("DOMContentLoaded", () => {
+    restoreQuery();
+    applySliderToImages();
+    trackHoveredImages();
+
+    document.getElementById('searchForm')?.addEventListener('submit', persistQuery);
+
+    const playbackSpeedSelect = document.getElementById('playbackSpeedSelect');
+    const videoPlayer = document.getElementById('videoPlayer');
+    const videoModalElement = document.getElementById('videoModal');
+
+    playbackSpeedSelect?.addEventListener('change', () => {
+        videoPlayer.playbackRate = parseFloat(playbackSpeedSelect.value);
+    });
+
+    videoModalElement?.addEventListener('show.bs.modal', () => {
+        playbackSpeedSelect.value = "2";
+        videoPlayer.playbackRate = 2;
+    });
+
+    videoModalElement?.addEventListener('hide.bs.modal', () => {
+        videoPlayer.pause();
+        videoPlayer.currentTime = 0;
+        videoPlayer.playbackRate = 1;
+    });
+
+    document.addEventListener('keydown', handleShortcuts);
+});
+
+function toggleHiddenBar() {
+    const hiddenBar = document.getElementById('hiddenBar');
+    hiddenBar?.classList.toggle('open');
+}
+
+function getTeamID() {
+    const account = document.getElementById('accountInput').value;
+    const password = document.getElementById('passwordInput').value;
+    if (!account || !password) return alert('Please provide account and password.');
+
+    fetch('https://eventretrieval.one/api/v2/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ username: account, password: password })
+    })
+    .then(res => res.json())
+    .then(data => document.getElementById('teamIDInput').value = data["sessionId"])
+    .catch(err => console.error('Error:', err));
+}
+
+function getEvaluationID() {
+    const account = document.getElementById('accountInput').value;
+    const password = document.getElementById('passwordInput').value;
+    const teamID = document.getElementById('teamIDInput').value;
+    if (!account || !password || !teamID) return alert('Please provide all required information.');
+
+    const url = `http://localhost:8909/api/v2/client/evaluation/list?teamid=${teamID}`;
+
+    fetch(url, {
+        method: 'GET',
+        headers: {
+            'Content-Type': 'application/json',
+            'Authorization': 'Basic ' + btoa(`${account}:${password}`)
+        }
+    })
+    .then(res => res.json())
+    .then(data => console.log('Evaluation IDs:', data.map(e => e.id)))
+    .catch(err => console.error('Error:', err));
+}
+
+function applySliderToImages() {
+    const slider = document.getElementById('imageSizeSlider');
+    const output = document.getElementById('sliderValue');
+    const images = document.querySelectorAll('.big-img');
+
+    if (slider && output) {
+        slider.oninput = function () {
+            const w = this.value;
+            const h = w / 2;
+            output.textContent = `${w}px`;
+            images.forEach(img => {
+                img.style.width = `${w}px`;
+                img.style.height = `${h}px`;
+            });
+        };
+    }
+}
+
+function persistQuery() {
+    const queryInput = document.getElementById('query_table').value;
+    localStorage.setItem('queryText', queryInput);
+}
+
+function restoreQuery() {
+    const savedQuery = localStorage.getItem('queryText');
+    if (savedQuery) document.getElementById('query_table').value = savedQuery;
+}
+
+function submitAPI(submissionType) {
+    const sessionID = getSessionID();
+    const evaluationID = getEvaluationIDValue();
+    const videoName = document.getElementById("videoNameInput").value;
+    const frame = document.getElementById("frameInput").value;
+    const qaAnswer = document.getElementById("qaAnswer").value;
+
+    if (!sessionID || !evaluationID) return alert('Session ID or Evaluation ID missing.');
+
+    let requestBody = {
+        session: sessionID,
+        answerSets: [{ answers: [] }]
+    };
+
+    if (submissionType === "QA") {
+        requestBody.answerSets[0].answers.push({ text: `${qaAnswer}-${videoName}-${frame}` });
+    } else if (submissionType === "KIS") {
+        requestBody.answerSets[0].answers.push({ mediaItemName: videoName, start: frame, end: frame });
+    }
+
+    fetch(`http://localhost:8909/api/v2/submit/${evaluationID}?session=${sessionID}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(requestBody)
+    })
+    .then(res => res.headers.get('content-type')?.includes('application/json') ? res.json() : res.text())
+    .then(data => {
+        const box = document.getElementById("statusBox");
+        box.value = typeof data === 'object' ? JSON.stringify(data) : data;
+    })
+    .catch(error => document.getElementById("statusBox").value = "Error: " + error.message);
+}
+
+function handleShortcuts(event) {
+    const queryInput = document.getElementById('query_table');
+    const transCheckbox = document.getElementById('trans');
+    const hoverImgPath = hoverImagePath;
+
+    if (event.ctrlKey) {
+        switch (event.key) {
+            case '5':
+                event.preventDefault();
+                if (hoverImgPath) {
+                    queryInput.value = hoverImgPath;
+                    document.getElementById('summary').value = 1;
+                    document.getElementById('Laion').click();
+                    document.getElementById('submit').click();
+                }
+                break;
+            case 'k':
+                event.preventDefault();
+                queryInput.focus();
+                break;
+            case '1':
+            case '2':
+            case '3':
+            case '4':
+                event.preventDefault();
+                document.getElementById(['Laion','DFN5B','Combine','SigLIP'][parseInt(event.key)-1]).click();
+                document.getElementById('submit').click();
+                break;
+            case 'm':
+                event.preventDefault();
+                if (transCheckbox) transCheckbox.checked = !transCheckbox.checked;
+                break;
+        }
+    }
+}
+
+let hoverImagePath = "";
+function trackHoveredImages() {
+    document.querySelectorAll('.big-img').forEach(img => {
+        img.addEventListener('mouseenter', () => hoverImagePath = img.src);
+
+        img.addEventListener('click', (event) => {
+            const imgId = img.id.split(',');
+            const videoName = imgId[2];
+            document.getElementById('videoNameInput').value = videoName;
+
+            let timeParts = imgId[0].split(":").map(Number);
+            let timeInMs = timeParts.length === 2 ? timeParts[0] * 60 * 1000 + timeParts[1] * 1000 : 0;
+            document.getElementById('frameInput').value = timeInMs;
+
+            if (event.altKey && event.button === 0) {
+                const timeInSec = timeParts.reduce((acc, val, idx) => acc + val * [3600, 60, 1][3 - timeParts.length + idx], 0);
+                const subfolder = videoName.substring(0, 3);
+                const path = `/img/dataset/KLTN/0/frames/autoshot/Keyframe_${subfolder}/keyframes/${videoName}/image.jpg`;
+
+                const player = document.getElementById('videoPlayer');
+                const source = document.getElementById('videoSource');
+                source.src = path;
+                player.load();
+
+                document.getElementById('videoModalLabel').textContent = `${videoName} ${imgId[0]}`;
+
+                player.addEventListener('loadedmetadata', () => {
+                    player.currentTime = timeInSec;
+                    player.play();
+                }, { once: true });
+
+                new bootstrap.Modal(document.getElementById('videoModal')).show();
+            }
+        });
+    });
+}
+
+</script>
+</body>
+
+</html>

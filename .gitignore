@@ -1,0 +1,3 @@
+Util/Cache/
+*.bin
+**/blobs/*

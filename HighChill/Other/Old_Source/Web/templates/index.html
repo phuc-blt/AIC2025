@@ -1,0 +1,608 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous">
+    </script>
+</head>
+
+<style>
+    img {
+        border: 1px solid #ff0000;
+        /* Gray border */
+        border-radius: 4px;
+        /* Rounded border */
+        padding: 5px;
+        /* Some padding */
+        width: 234px;
+        /* Set a small width */
+    }
+
+    /* Add a hover effect (blue shadow) */
+    img:hover {
+        box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.5);
+        transform: scale(1.5);
+    }
+    .pagination-box {
+        display: inline-block;
+        margin: 0 5px;
+    }
+    .image-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+    .page-link {
+        display: block;
+        padding: 10px;
+        border-radius: 4px;
+        text-decoration: none;
+        color: #333;
+        border: 1px solid #ddd;
+    }
+
+    .page-link:hover {
+        background-color: #f0f0f0;
+    }
+
+    .active-page {
+        background-color: #007bff;
+        color: white;
+        border-color: #007bff;
+    }
+
+    .slider-container {
+        display: flex;
+        align-items: center;
+        margin-top: 10px;
+    }
+
+    .slider {
+        margin: 0 10px;
+        width: 200px;
+    }
+    .hidden-bar {
+        position: fixed;
+        right: -300px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 300px;
+        padding: 15px;
+        background: #f1f1f1;
+        border: 1px solid #ddd;
+        box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+        transition: right 0.5s;
+    }
+
+    .hidden-bar.open {
+        right: 0;
+    }
+
+    .toggle-bar-btn {
+        position: fixed;
+        top: 50%;
+        right: 0;
+        transform: translateY(-50%);
+        background: #007bff;
+        color: white;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+        z-index: 1000;
+    }
+</style>
+
+<body>
+
+
+
+    <div id="Text_search" class="text-center">
+        <form method="POST" action="/predict" id="searchForm">
+            <input class="" name="text" id="query_table" type="text"
+                placeholder="Enter your queries..." style="width: 700px;" />
+            <input class="" name="model" id="Laion" type="radio" value="Laion" checked>
+            <label for="Laion">Laion</label>
+            <input class="" name="model" id="DFN5B" type="radio" value="DFN5B">
+            <label for="DFN5B">DFN5B</label>
+            <input class="" name="model" id="SigLIP" type="radio" value="SigLIP">
+            <label for="SigLIP">SigLIP</label>
+            <input class="" name="model" id="Combine" type="radio" value="Combine" >
+            <label for="Combine">Combine</label> 
+            <input class="" name="temporal" id="temporal" type="checkbox" value="1" >
+            <label for="temporal">Temporal</label>
+            <button class="w3-btn w3-white w3-border w3-border-red w3-text-red w3-small" type="submit" id="submit">Submit</button>
+        </form>
+
+        <!-- Slider for image size -->
+        <div class="center slider-container">
+            <label for="imageSizeSlider">Adjust Image Size:</label>
+            <input type="range" id="imageSizeSlider" min="100" max="1000" value="234" class="slider">
+            <span id="sliderValue">234px</span>
+        </div>
+
+        <div class="d-flex mt-3 align-items-center">
+            <!-- Video name input -->
+            <input type="text" id="videoNameInput" class="form-control"  placeholder="Enter video name">
+
+            <!-- Frame number input -->
+            <input type="text" id="frameInput" class="form-control"  placeholder="Enter frame number">
+
+            <!-- QA Answer input (optional) -->
+            <input type="text" id="qaAnswer" class="form-control" placeholder="Enter QA Answer (optional)">
+
+            <!-- Status box -->
+            <input type="text" id="statusBox" class="form-control status-box" readonly placeholder="statusBox">
+        </div>          
+    </div>
+
+<!-- image -->
+<div class="image-container">
+    {% if query_path %}
+    <img src="{{ query_path }}" width="150px">
+    {% endif %}
+    {% for f, id, start in files %}
+    <div class="thumbnail" style="float: left;">
+        <img class="w3-image big-img" id="{{id}}" src="{{ url_for('download_file', filename=f) }}" height="300px" value="1">
+    </div>
+    {% endfor %}
+</div>
+
+<!-- Video Modal -->
+<div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="videoModalLabel">Video Preview</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <video id="videoPlayer" class="w-100" controls>
+                    <source id="videoSource" src="" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <!-- Add playback speed control -->
+                <div class="mt-3">
+                    <label for="playbackSpeedSelect">Playback Speed:</label>
+                    <select id="playbackSpeedSelect" class="form-select" style="width: auto; display: inline-block;">
+                        <option value="0.25">0.25x</option>
+                        <option value="0.5">0.5x</option>
+                        <option value="0.75">0.75x</option>
+                        <option value="1" selected>1x</option>
+                        <option value="1.25">1.25x</option>
+                        <option value="1.5">1.5x</option>
+                        <option value="1.75">1.75x</option>
+                        <option value="2">2x</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const sessionID = "CL5-7WD2IaG2BjrgWxLNy5CPkJV-Ygkr";
+    const evaluationID = "4a3a4519-a9a9-47e2-b6b4-acc9ae55114f";
+    document.getElementById("sessionIDInput").value = sessionID;
+    document.getElementById("evaluationIDInput").value = evaluationID;
+    function toggleHiddenBar() {
+        const hiddenBar = document.getElementById('hiddenBar');
+        if (hiddenBar.classList.contains('open')) {
+            hiddenBar.classList.remove('open');
+        } else {
+            hiddenBar.classList.add('open');
+        }
+    }
+
+
+    function getTeamID() {
+        const account = document.getElementById('accountInput').value;
+        const password = document.getElementById('passwordInput').value;
+        if (!account || !password) {
+            alert('Please provide account and password.');
+            return;
+        }
+
+        fetch('https://eventretrieval.one/api/v2/login ', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                "username": account,
+                "password": password
+            })
+        })
+            .then(response => response.json())
+            .then(data => {
+                console.log('Team ID:', data["sessionId"]);
+                document.getElementById('teamIDInput').value = data["sessionId"];
+            })
+            .catch(error => {
+                console.error('Error:', error);
+            });
+    }
+
+    function getEvaluationID() {
+        const account = document.getElementById('accountInput').value;
+        const password = document.getElementById('passwordInput').value;
+        const teamID = document.getElementById('teamIDInput').value;
+    
+        if (!account || !password || !teamID) {
+            alert('Please provide all required information.');
+            return;
+        }
+    
+        // Build the GET request URL with teamID as the sessionid parameter
+        const url = `https://eventretrieval.one/api/v2/client/evaluation/list?teamid=${teamID}`;
+    
+        // Make the GET request
+        fetch(url, {
+            method: 'GET',
+            headers: {
+                'Content-Type': 'application/json',
+                // Include Basic Auth if needed (or other required headers)
+                'Authorization': 'Basic ' + btoa(`${account}:${password}`)
+            }
+        })
+            .then(response => response.json())
+            .then(data => {
+                console.log('Evaluation ID:', data[0]['id']);
+                console.log('Evaluation ID: ', data[1]['id']);
+                // Use evaluation ID for further operations
+            })
+            .catch(error => {
+                console.error('Error:', error);
+            });
+    }
+    
+let hoverImagePath = ""; // To store the hovered image path
+
+// Handle image size slider
+const slider = document.getElementById('imageSizeSlider');
+const output = document.getElementById('sliderValue');
+
+// Store itemsPerPage in localStorage
+let itemsPerPage = localStorage.getItem('itemsPerPage') ? parseInt(localStorage.getItem('itemsPerPage')) : 48;  // Default to 10 if not set
+
+// Function to apply the slider event to all images
+function applySliderToImages() {
+    const images = document.querySelectorAll('.big-img'); // Re-select images on each page load
+
+    // Update the image size and the slider value in real-time
+    slider.oninput = function () {
+        const widthValue = this.value; // Get the current width value from the slider
+        const heightValue = widthValue / 2; // Height is 1.5 times the width
+
+        output.textContent = widthValue + 'px'; // Update the slider value display
+        images.forEach(img => {
+            img.style.width = widthValue + 'px';  // Adjust the image width
+            img.style.height = heightValue + 'px'; // Adjust the image height (1.5x the width)
+        });
+    };
+}
+
+// Function to persist query to localStorage
+function persistQuery() {
+    const queryInput = document.getElementById('query_table').value;
+    console.log('Query:', queryInput); // Debugging output
+    localStorage.setItem('queryText', queryInput); // Save query to localStorage
+}
+
+// Function to restore query from localStorage
+function restoreQuery() {
+    const savedQuery = localStorage.getItem('queryText');
+    if (savedQuery) {
+        document.getElementById('query_table').value = savedQuery; // Restore query to the input field
+    }
+}
+
+
+function submitAPI(submissionType) {
+    document.getElementById("sessionIDInput").value = sessionID;
+    document.getElementById("evaluationIDInput").value = evaluationID;
+    const videoName = document.getElementById("videoNameInput").value;
+    const frame = document.getElementById("frameInput").value;
+    const qaAnswer = document.getElementById("qaAnswer").value;
+
+    if (!sessionID || !evaluationID) {
+        alert('Please provide Session ID and Evaluation ID.');
+        return;
+    }
+
+    // Prepare the request body based on submission type (QA or KIS)
+    let requestBody = {};
+
+    if (submissionType === "QA") {
+        // Prepare the QA submission body
+        requestBody = {
+            "session": sessionID,
+            "answerSets": [{
+                "answers": [{
+                    "text": `${qaAnswer}-${videoName}-${frame}`
+                }]
+            }]
+        };
+    } else if (submissionType === "KIS") {
+        // Prepare the KIS submission body
+        requestBody = {
+            "session": sessionID,
+            "answerSets": [{
+                "answers": [{
+                    "mediaItemName": videoName,
+                    "start": frame,
+                    "end": parseInt(frame) + 1000
+                }]
+            }]
+        };
+    }
+
+    console.log("Request Body:", requestBody);
+
+    // Send the POST request to the evaluation submit endpoint
+    fetch(`https://eventretrieval.one/api/v2/submit/${evaluationID}?session=${sessionID}`, {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(requestBody)
+    })
+    .then(response => {
+        const contentType = response.headers.get('content-type');
+        
+        // Check if the response is empty or not JSON formatted
+        if (contentType && contentType.includes('application/json')) {
+            return response.json();
+        } else {
+            return response.text();  // Handle non-JSON response
+        }
+    })
+    .then(data => {
+        if (typeof data === 'object') {
+            console.log(data);
+            document.getElementById("statusBox").value = JSON.stringify(data);  // Handle JSON response
+        } else {
+            document.getElementById("statusBox").value = data["submission"];  // Handle plain text response
+        }
+    })
+    .catch((error) => {
+        document.getElementById("statusBox").value = "Error: " + error.message;
+    });
+}
+
+
+
+
+document.addEventListener('DOMContentLoaded', function () {
+    // Existing code variables and functions
+
+    // Function to apply the slider event to all images
+    function applySliderToImages() {
+        const images = document.querySelectorAll('.big-img'); // Re-select images on each page load
+
+        // Update the image size and the slider value in real-time
+        slider.oninput = function () {
+            const widthValue = this.value; // Get the current width value from the slider
+            const heightValue = widthValue / 2; // Adjust height as needed
+
+            output.textContent = widthValue + 'px'; // Update the slider value display
+            images.forEach(img => {
+                img.style.width = widthValue + 'px';  // Adjust the image width
+                img.style.height = heightValue + 'px'; // Adjust the image height
+            });
+        };
+    }
+
+    // Function to persist query to localStorage
+    function persistQuery() {
+        const queryInput = document.getElementById('query_table').value;
+        console.log('Query:', queryInput); // Debugging output
+        localStorage.setItem('queryText', queryInput); // Save query to localStorage
+    }
+
+    // Function to restore query from localStorage
+    function restoreQuery() {
+        const savedQuery = localStorage.getItem('queryText');
+        if (savedQuery) {
+            document.getElementById('query_table').value = savedQuery; // Restore query to the input field
+        }
+    }
+
+    let hoverImagePath = ""; // To store the hovered image path
+
+    // Function to handle hovered images
+    function trackHoveredImages() {
+        const images = document.querySelectorAll('.big-img');
+        images.forEach(function (img) {
+            img.addEventListener('mouseenter', function () {
+                hoverImagePath = img.src;  // Capture the image path when mouse enters
+            });
+        });
+    }
+
+
+    applySliderToImages(); // Re-apply slider to images on each page
+    trackHoveredImages(); // Track hovered images on each page
+
+    // Restore query on page load
+    restoreQuery();
+
+    // Add an event listener to save query before form submission
+    document.getElementById('searchForm').addEventListener('submit', persistQuery);
+
+    // Handle keyboard shortcuts
+    document.addEventListener('keydown', function (event) {
+        if (event.ctrlKey && event.key === '4') {
+            event.preventDefault();
+
+            if (hoverImagePath) {
+                // Set the image path to the search box
+                document.getElementById('query_table').value = hoverImagePath;
+                document.getElementById('summary').value = 1;
+                document.getElementById('Laion').click();
+                document.getElementById('submit').click();
+            }
+        }
+
+        if (event.ctrlKey && event.key === 'k') {
+            event.preventDefault();
+            document.getElementById('query_table').focus();
+        }
+        if (event.ctrlKey && event.key === '1') {
+            event.preventDefault();
+            document.getElementById('Laion').click();
+            document.getElementById('submit').click();
+        }
+        if (event.ctrlKey && event.key === '2') {
+            event.preventDefault();
+            document.getElementById('DFN5B').click();
+            document.getElementById('submit').click();
+        }
+        if (event.ctrlKey && event.key === '3') {
+            event.preventDefault();
+            document.getElementById('Combine').click();
+            document.getElementById('submit').click();
+        }
+        if (event.ctrlKey && event.key === '5') {
+            event.preventDefault();
+            document.getElementById('trans').click();
+            document.getElementById('Laion').click();
+            document.getElementById('submit').click();
+        }
+        if (event.ctrlKey && event.key.toLowerCase() === 'm') {
+            event.preventDefault();
+            const checkBox = document.getElementById('trans');
+            if (checkBox) {
+                checkBox.checked = !checkBox.checked;
+                console.log('Checkbox state:', checkBox.checked);
+            } else {
+                console.log('Checkbox with ID "trans" not found.');
+            }
+        }
+    });
+
+    // Video Modal functionality
+    var images = document.querySelectorAll('.big-img');
+
+    images.forEach(function (img) {
+        img.addEventListener('click', function (event) {
+            // Get the image ID and split by commas
+            var imgId = img.id.split(',');
+            // Set the video name (from the third element)
+            console.log(imgId);
+            var videoName = imgId[2];  // Assuming video name is at index 2
+            console.log(videoName);
+            document.getElementById('videoNameInput').value = videoName;
+
+            var timeString = imgId[0];
+            let timeParts = timeString.split(":").map(Number); // Split by ':' and convert to numbers
+            let timeInMilliseconds = 0;
+    
+            if (timeParts.length === 2) { // MM:SS format
+                timeInMilliseconds = (timeParts[0] * 60 * 1000) + (timeParts[1] * 1000); // Convert to milliseconds
+            }
+    
+            // Set the frameInput to the time in milliseconds
+            document.getElementById('frameInput').value = timeInMilliseconds;
+    
+            if (event.altKey && event.button === 0) {
+                event.preventDefault();
+                // Split the path_arr from img.id
+                var path_arr = img.id.split(",");
+
+                // Get the timestamp from path_arr[0]
+                let timeString = path_arr[0];  // Assuming time is in "MM:SS" format or "HH:MM:SS"
+                let timeParts = timeString.split(":").map(Number);
+                console.log("Time part: ",timeParts);
+                // Convert the timestamp to seconds
+                let timeInSeconds = 0;
+                if (timeParts.length === 3) {
+                    timeInSeconds = timeParts[0] * 3600 + timeParts[1] * 60 + timeParts[2];  // HH:MM:SS
+                } else if (timeParts.length === 2) {
+                    timeInSeconds = timeParts[0] * 60 + timeParts[1];  // MM:SS
+                }
+                console.log(parseInt(path_arr[2].substring(1, 3)));
+                if (parseInt(path_arr[2].substring(1, 3)) >= 13 && parseInt(path_arr[2].substring(1, 3)) <= 24) {
+                    var path = "/aic_huytq/img/dataset/AIC2024/original_dataset/1/videos/Videos_" + path_arr[2].substring(0, 3) + "/video/" + path_arr[2] + ".mp4";
+                } else {
+                    if (parseInt(path_arr[2].substring(1, 3)) <= 12) {
+                        var path = "/aic_huytq/img/dataset/AIC2024/original_dataset/0/videos/Videos_" + path_arr[2].substring(0, 3) + "/video/" + path_arr[2] + ".mp4";
+                    } else {
+                        var path = "/aic_huytq/img/dataset/AIC2024/original_dataset/2/videos/Videos_" + path_arr[2].substring(0, 3) + "/video/" + path_arr[2] + ".mp4";
+                    }
+                }
+
+
+                // Get the video player and set the source
+                var videoPlayer = document.getElementById('videoPlayer');
+                var videoSource = document.getElementById('videoSource');
+
+                videoSource.src = path;
+                videoPlayer.load();
+
+                // Update the modal title with path_arr[2] + path_arr[0]
+                var modalTitle = document.getElementById('videoModalLabel');
+                modalTitle.textContent = path_arr[2] + " " + path_arr[0];
+
+                // Once the video is loaded, seek to the specific time and play
+                videoPlayer.addEventListener('loadedmetadata', function () {
+                    if (!isNaN(timeInSeconds)) {
+                        videoPlayer.currentTime = timeInSeconds;
+                    }
+                    videoPlayer.play();
+                });
+
+                // Show the modal
+                var videoModalElement = document.getElementById('videoModal');
+                var videoModalInstance = new bootstrap.Modal(videoModalElement);
+                videoModalInstance.show();
+
+                // Ensure playback speed is reset
+                playbackSpeedSelect.value = "2";
+                videoPlayer.playbackRate = 2;
+            }
+        });
+    });
+
+    // Get the playback speed select element and the video player
+    const playbackSpeedSelect = document.getElementById('playbackSpeedSelect');
+    const videoPlayer = document.getElementById('videoPlayer');
+
+    // Add event listener to change the playback speed
+    playbackSpeedSelect.addEventListener('change', function() {
+        videoPlayer.playbackRate = parseFloat(this.value);
+    });
+
+    // Get the modal element
+    const videoModalElement = document.getElementById('videoModal');
+
+    // When the modal is shown, reset the playback speed to 1x
+    videoModalElement.addEventListener('show.bs.modal', function () {
+        playbackSpeedSelect.value = "2";
+        videoPlayer.playbackRate = 2;
+    });
+
+    // Reset video playback position when the modal is closed
+    videoModalElement.addEventListener('hide.bs.modal', function () {
+        videoPlayer.pause();
+        videoPlayer.currentTime = 0;  // Reset time to 0
+        videoPlayer.playbackRate = 1; // Reset playback speed
+    });
+
+    // Track hovered image
+    trackHoveredImages();
+});
+
+
+
+    </script>
+</body>
+
+</html>

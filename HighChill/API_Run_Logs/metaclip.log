@@ -1,0 +1,152 @@
+[2025-11-07 16:30:14 +0700] [1357548] [INFO] Starting gunicorn 23.0.0
+[2025-11-07 16:30:14 +0700] [1357548] [INFO] Listening at: http://0.0.0.0:8594 (1357548)
+[2025-11-07 16:30:14 +0700] [1357548] [INFO] Using worker: uvicorn.workers.UvicornWorker
+[2025-11-07 16:30:14 +0700] [1357606] [INFO] Booting worker with pid: 1357606
+[2025-11-07 16:30:14 +0700] [1357618] [INFO] Booting worker with pid: 1357618
+[2025-11-07 16:30:14 +0700] [1357638] [INFO] Booting worker with pid: 1357638
+[2025-11-07 16:30:14 +0700] [1357648] [INFO] Booting worker with pid: 1357648
+[2025-11-07 16:30:14 +0700] [1357649] [INFO] Booting worker with pid: 1357649
+[2025-11-07 16:30:14 +0700] [1357674] [INFO] Booting worker with pid: 1357674
+[2025-11-07 16:30:14 +0700] [1357679] [INFO] Booting worker with pid: 1357679
+2025-11-07 16:30:18,227 | INFO | Building FAISS index...
+2025-11-07 16:30:18,228 | INFO | Building FAISS index...
+2025-11-07 16:30:18,286 | INFO | Building FAISS index...
+2025-11-07 16:30:18,287 | INFO | Building FAISS index...
+2025-11-07 16:30:18,287 | INFO | Building FAISS index...
+2025-11-07 16:30:18,287 | INFO | Building FAISS index...
+2025-11-07 16:30:18,461 | INFO | Building FAISS index...
+Adding features to index:   0%|          | 0/1478 [00:00<?, ?it/s]Adding features to index:   0%|          | 0/1478 [00:00<?, ?it/s]Adding features to index:   0%|          | 0/1478 [00:00<?, ?it/s]Adding features to index:   0%|          | 0/1478 [00:00<?, ?it/s]Adding features to index:   0%|          | 0/1478 [00:00<?, ?it/s]Adding features to index:   0%|          | 0/1478 [00:00<?, ?it/s]Adding features to index:   0%|          | 0/1478 [00:00<?, ?it/s]Adding features to index:   0%|          | 1/1478 [00:00<02:41,  9.16it/s]Adding features to index:   0%|          | 2/1478 [00:00<01:28, 16.71it/s]Adding features to index:   0%|          | 2/1478 [00:00<01:28, 16.67it/s]Adding features to index:   0%|          | 2/1478 [00:00<01:28, 16.63it/s]Adding features to index:   0%|          | 2/1478 [00:00<02:09, 11.36it/s]Adding features to index:   0%|          | 2/1478 [00:00<02:11, 11.26it/s]Adding features to index:   0%|          | 2/1478 [00:00<01:58, 12.43it/s]Adding features to index:   0%|          | 4/1478 [00:00<01:29, 16.55it/s]Adding features to index:   0%|          | 3/1478 [00:00<01:53, 12.98it/s]Adding features to index:   0%|          | 4/1478 [00:00<01:53, 12.96it/s]Adding features to index:   0%|          | 5/1478 [00:00<01:30, 16.33it/s]Adding features to index:   0%|          | 4/1478 [00:00<02:12, 11.15it/s]Adding features to index:   0%|          | 4/1478 [00:00<02:13, 11.04it/s]Adding features to index:   0%|          | 4/1478 [00:00<02:34,  9.52it/s]Adding features to index:   0%|          | 5/1478 [00:00<02:17, 10.68it/s]Adding features to index:   0%|          | 6/1478 [00:00<01:48, 13.50it/s]Adding features to index:   0%|          | 6/1478 [00:00<02:06, 11.61it/s]Adding features to index:   0%|          | 7/1478 [00:00<01:49, 13.41it/s]Adding features to index:   0%|          | 6/1478 [00:00<02:10, 11.31it/s]Adding features to index:   0%|          | 6/1478 [00:00<02:00, 12.19it/s]Adding features to index:   0%|          | 6/1478 [00:00<02:00, 12.22it/s]Adding features to index:   1%|          | 10/1478 [00:00<01:16, 19.21it/s]Adding features to index:   1%|          | 11/1478 [00:00<01:03, 23.16it/s]Adding features to index:   1%|          | 10/1478 [00:00<01:15, 19.36it/s]Adding features to index:   1%|          | 10/1478 [00:00<01:22, 17.80it/s]Adding features to index:   1%|          | 11/1478 [00:00<01:17, 18.94it/s]Adding features to index:   1%|          | 13/1478 [00:00<01:06, 21.92it/s]Adding features to index:   1%|          | 15/1478 [00:00<00:56, 25.94it/s]Adding features to index:   1%|          | 14/1478 [00:00<00:59, 24.64it/s]Adding features to index:   1%|          | 15/1478 [00:00<01:00, 24.30it/s]Adding features to index:   1%|          | 14/1478 [00:00<01:03, 23.19it/s]Adding features to index:   1%|          | 17/1478 [00:00<01:04, 22.80it/s]Adding features to index:   1%|          | 18/1478 [00:00<01:03, 23.07it/s]Adding features to index:   1%|          | 17/1478 [00:00<01:12, 20.08it/s]Adding features to index:   1%|          | 18/1478 [00:00<01:07, 21.48it/s]Adding features to index:   1%|          | 17/1478 [00:00<01:10, 20.67it/s]Adding features to index:   1%|▏         | 21/1478 [00:01<01:07, 21.60it/s]Adding features to index:   1%|▏         | 21/1478 [00:01<01:06, 21.80it/s]Adding features to index:   1%|▏         | 21/1478 [00:01<01:05, 22.21it/s]Adding features to index:   1%|▏         | 20/1478 [00:01<01:14, 19.67it/s]Adding features to index:   1%|▏         | 20/1478 [00:01<01:17, 18.76it/s]Adding features to index:   2%|▏         | 24/1478 [00:02<03:37,  6.70it/s]Adding features to index:   2%|▏         | 24/1478 [00:02<03:48,  6.35it/s]Adding features to index:   2%|▏         | 24/1478 [00:02<03:51,  6.29it/s]Adding features to index:   2%|▏         | 23/1478 [00:02<04:06,  5.90it/s]Adding features to index:   2%|▏         | 23/1478 [00:02<04:34,  5.31it/s]Adding features to index:   2%|▏         | 26/1478 [00:02<04:18,  5.62it/s]Adding features to index:   2%|▏         | 26/1478 [00:04<08:33,  2.83it/s]Adding features to index:   2%|▏         | 26/1478 [00:04<08:10,  2.96it/s]Adding features to index:   2%|▏         | 25/1478 [00:04<08:45,  2.77it/s]Adding features to index:   2%|▏         | 25/1478 [00:04<08:38,  2.80it/s]Adding features to index:   2%|▏         | 28/1478 [00:04<09:14,  2.61it/s]Adding features to index:   2%|▏         | 28/1478 [00:05<08:26,  2.86it/s]Adding features to index:   2%|▏         | 28/1478 [00:05<08:10,  2.95it/s]Adding features to index:   2%|▏         | 29/1478 [00:05<08:48,  2.74it/s]Adding features to index:   2%|▏         | 27/1478 [00:05<08:56,  2.71it/s]Adding features to index:   2%|▏         | 27/1478 [00:05<08:50,  2.73it/s]Adding features to index:   2%|▏         | 29/1478 [00:05<07:52,  3.07it/s]Adding features to index:   2%|▏         | 28/1478 [00:05<08:11,  2.95it/s]Adding features to index:   2%|▏         | 30/1478 [00:05<08:47,  2.75it/s]Adding features to index:   2%|▏         | 29/1478 [00:05<08:15,  2.92it/s]Adding features to index:   2%|▏         | 28/1478 [00:05<09:12,  2.62it/s]Adding features to index:   1%|          | 8/1478 [00:05<23:36,  1.04it/s]Adding features to index:   2%|▏         | 30/1478 [00:05<08:39,  2.78it/s]Adding features to index:   1%|          | 8/1478 [00:05<26:14,  1.07s/it]Adding features to index:   2%|▏         | 30/1478 [00:05<08:14,  2.93it/s]Adding features to index:   2%|▏         | 31/1478 [00:05<08:40,  2.78it/s]Adding features to index:   2%|▏         | 29/1478 [00:05<08:11,  2.95it/s]Adding features to index:   2%|▏         | 29/1478 [00:05<08:49,  2.74it/s]Adding features to index:   1%|          | 9/1478 [00:05<19:58,  1.23it/s]Adding features to index:   2%|▏         | 31/1478 [00:06<09:09,  2.63it/s]Adding features to index:   1%|          | 9/1478 [00:06<22:55,  1.07it/s]Adding features to index:   2%|▏         | 31/1478 [00:06<09:30,  2.54it/s]Adding features to index:   2%|▏         | 32/1478 [00:06<10:00,  2.41it/s]Adding features to index:   2%|▏         | 30/1478 [00:06<09:30,  2.54it/s]Adding features to index:   2%|▏         | 30/1478 [00:06<08:58,  2.69it/s]Adding features to index:   1%|          | 10/1478 [00:06<18:21,  1.33it/s]Adding features to index:   2%|▏         | 32/1478 [00:06<08:38,  2.79it/s]Adding features to index:   1%|          | 10/1478 [00:06<19:45,  1.24it/s]Adding features to index:   2%|▏         | 31/1478 [00:06<08:42,  2.77it/s]Adding features to index:   2%|▏         | 33/1478 [00:06<09:42,  2.48it/s]Adding features to index:   2%|▏         | 32/1478 [00:06<09:21,  2.58it/s]Adding features to index:   2%|▏         | 31/1478 [00:06<08:56,  2.70it/s]Adding features to index:   1%|          | 11/1478 [00:06<15:25,  1.58it/s]Adding features to index:   2%|▏         | 33/1478 [00:06<08:41,  2.77it/s]Adding features to index:   1%|          | 11/1478 [00:06<16:21,  1.49it/s]Adding features to index:   2%|▏         | 32/1478 [00:06<08:41,  2.77it/s]Adding features to index:   2%|▏         | 33/1478 [00:06<08:30,  2.83it/s]Adding features to index:   2%|▏         | 32/1478 [00:06<08:11,  2.94it/s]Adding features to index:   1%|          | 12/1478 [00:06<12:55,  1.89it/s]Adding features to index:   2%|▏         | 34/1478 [00:06<08:51,  2.72it/s]Adding features to index:   1%|          | 12/1478 [00:07<13:15,  1.84it/s]Adding features to index:   2%|▏         | 34/1478 [00:07<07:52,  3.05it/s]Adding features to index:   2%|▏         | 33/1478 [00:07<06:50,  3.52it/s]Adding features to index:   1%|          | 13/1478 [00:07<10:15,  2.38it/s]Adding features to index:   2%|▏         | 35/1478 [00:07<07:08,  3.37it/s]Adding features to index:   2%|▏         | 34/1478 [00:07<07:16,  3.31it/s]Adding features to index:   2%|▏         | 34/1478 [00:07<05:53,  4.08it/s]Adding features to index:   1%|          | 16/1478 [00:07<05:37,  4.34it/s]Adding features to index:   3%|▎         | 38/1478 [00:07<03:34,  6.72it/s]Adding features to index:   3%|▎         | 38/1478 [00:07<02:43,  8.81it/s]Adding features to index:   1%|          | 18/1478 [00:07<03:49,  6.35it/s]Adding features to index:   3%|▎         | 40/1478 [00:07<02:45,  8.68it/s]Adding features to index:   2%|▏         | 26/1478 [00:07<01:57, 12.34it/s]Adding features to index:   3%|▎         | 49/1478 [00:07<01:07, 21.11it/s]Adding features to index:   2%|▏         | 27/1478 [00:07<01:41, 14.31it/s]Adding features to index:   3%|▎         | 49/1478 [00:07<01:17, 18.43it/s]Adding features to index:   2%|▏         | 34/1478 [00:07<01:15, 19.11it/s]Adding features to index:   5%|▌         | 77/1478 [00:07<00:24, 56.44it/s]Adding features to index:   5%|▌         | 77/1478 [00:07<00:25, 54.57it/s]Adding features to index:  13%|█▎        | 190/1478 [00:07<00:05, 238.37it/s]Adding features to index:  13%|█▎        | 190/1478 [00:07<00:05, 237.47it/s]Adding features to index:  16%|█▌        | 234/1478 [00:07<00:05, 236.98it/s]Adding features to index:  16%|█▌        | 234/1478 [00:07<00:05, 237.35it/s]Adding features to index:  18%|█▊        | 272/1478 [00:07<00:04, 263.72it/s]Adding features to index:  18%|█▊        | 272/1478 [00:07<00:04, 263.10it/s]Adding features to index:  25%|██▌       | 372/1478 [00:07<00:02, 421.44it/s]Adding features to index:  25%|██▌       | 372/1478 [00:07<00:02, 421.39it/s]Adding features to index:  31%|███▏      | 464/1478 [00:08<00:01, 537.45it/s]Adding features to index:  31%|███▏      | 464/1478 [00:08<00:01, 537.16it/s]Adding features to index:  36%|███▌      | 530/1478 [00:08<00:02, 336.02it/s]Adding features to index:  36%|███▌      | 530/1478 [00:08<00:02, 336.10it/s]Adding features to index:  44%|████▍     | 650/1478 [00:08<00:01, 482.82it/s]Adding features to index:  44%|████▍     | 650/1478 [00:08<00:01, 482.56it/s]Adding features to index:   3%|▎         | 46/1478 [00:12<11:05,  2.15it/s]Adding features to index:   3%|▎         | 46/1478 [00:12<09:27,  2.52it/s]Adding features to index:   5%|▌         | 77/1478 [00:12<02:29,  9.37it/s]Adding features to index:   5%|▌         | 77/1478 [00:12<02:27,  9.49it/s]Adding features to index:  13%|█▎        | 190/1478 [00:12<00:28, 45.66it/s]Adding features to index:  13%|█▎        | 190/1478 [00:12<00:28, 44.61it/s]Adding features to index:  49%|████▊     | 720/1478 [00:13<00:16, 46.06it/s] Adding features to index:  49%|████▉     | 721/1478 [00:13<00:16, 46.19it/s] Adding features to index:  52%|█████▏    | 770/1478 [00:14<00:12, 56.94it/s]Adding features to index:  56%|█████▋    | 833/1478 [00:14<00:08, 72.13it/s]Adding features to index:  59%|█████▉    | 869/1478 [00:14<00:06, 88.05it/s]Adding features to index:  61%|██████    | 901/1478 [00:14<00:06, 89.92it/s]Adding features to index:  63%|██████▎   | 933/1478 [00:14<00:04, 110.80it/s]Adding features to index:  69%|██████▊   | 1016/1478 [00:14<00:03, 117.69it/s]Adding features to index:  69%|██████▊   | 1016/1478 [00:14<00:03, 130.05it/s]Adding features to index:  72%|███████▏  | 1063/1478 [00:15<00:03, 110.29it/s]Adding features to index:  72%|███████▏  | 1065/1478 [00:15<00:03, 105.32it/s]Adding features to index:  75%|███████▍  | 1102/1478 [00:15<00:02, 128.39it/s]Adding features to index:  75%|███████▍  | 1106/1478 [00:15<00:03, 121.58it/s]Adding features to index:  83%|████████▎ | 1234/1478 [00:15<00:01, 229.03it/s]Adding features to index:  84%|████████▎ | 1237/1478 [00:15<00:01, 206.14it/s]Adding features to index:  88%|████████▊ | 1298/1478 [00:15<00:00, 260.09it/s]Adding features to index:  88%|████████▊ | 1303/1478 [00:15<00:00, 236.37it/s]Adding features to index:  97%|█████████▋| 1427/1478 [00:15<00:00, 391.62it/s]Adding features to index:  97%|█████████▋| 1441/1478 [00:15<00:00, 363.35it/s]Adding features to index: 100%|██████████| 1478/1478 [00:15<00:00, 93.19it/s] Adding features to index: 100%|██████████| 1478/1478 [00:15<00:00, 93.19it/s] Adding features to index:   3%|▎         | 46/1478 [00:17<18:09,  1.31it/s]Adding features to index:   3%|▎         | 46/1478 [00:17<10:23,  2.30it/s]Adding features to index:   3%|▎         | 46/1478 [00:17<08:55,  2.67it/s]Adding features to index:   5%|▌         | 77/1478 [00:17<03:42,  6.30it/s]Adding features to index:   5%|▌         | 77/1478 [00:17<04:30,  5.17it/s]Adding features to index:   5%|▌         | 77/1478 [00:17<03:31,  6.64it/s]Adding features to index:  15%|█▌        | 229/1478 [00:17<01:07, 18.63it/s]Adding features to index:  17%|█▋        | 256/1478 [00:17<00:52, 23.12it/s]
+[2025-11-07 16:30:40 +0700] [1357638] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/arbiter.py", line 608, in spawn_worker
+    worker.init_process()
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/uvicorn/workers.py", line 75, in init_process
+    super().init_process()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/workers/base.py", line 135, in init_process
+    self.load_wsgi()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/workers/base.py", line 147, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/util.py", line 370, in import_app
+    mod = importlib.import_module(module)
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1014, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 991, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 975, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 671, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/workspace/competitions/AIC_2025/SIU_ChillOut/HighChill/API_Faiss/MetaClip_FastAPI.py", line 148, in <module>
+    metaclip = MetaCLIP_Encoder()
+  File "/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/encoder_metaclip.py", line 15, in __init__
+    self.model = AutoModel.from_pretrained(model_id, torch_dtype=torch.float16, cache_dir=cache_dir).to(self.device)
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/transformers/modeling_utils.py", line 2905, in to
+    return super().to(*args, **kwargs)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1174, in to
+    return self._apply(convert)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 780, in _apply
+    module._apply(fn)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 780, in _apply
+    module._apply(fn)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 780, in _apply
+    module._apply(fn)
+  [Previous line repeated 3 more times]
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 805, in _apply
+    param_applied = fn(param)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1160, in convert
+    return t.to(
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 14.00 MiB. GPU 0 has a total capacity of 23.68 GiB of which 13.19 MiB is free. Process 3896590 has 362.89 MiB memory in use. Process 3896177 has 362.89 MiB memory in use. Process 848598 has 15.44 GiB memory in use. Process 984448 has 3.06 GiB memory in use. Process 1301562 has 1.17 GiB memory in use. Including non-PyTorch memory, this process has 2.10 GiB memory in use. Process 1357648 has 1.07 GiB memory in use. Of the allocated memory 1.78 GiB is allocated by PyTorch, and 118.75 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[2025-11-07 16:30:40 +0700] [1357638] [INFO] Worker exiting (pid: 1357638)
+
+[2025-11-07 16:30:40 +0700] [1357648] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/arbiter.py", line 608, in spawn_worker
+    worker.init_process()
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/uvicorn/workers.py", line 75, in init_process
+    super().init_process()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/workers/base.py", line 135, in init_process
+    self.load_wsgi()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/workers/base.py", line 147, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/util.py", line 370, in import_app
+    mod = importlib.import_module(module)
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1014, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 991, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 975, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 671, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/workspace/competitions/AIC_2025/SIU_ChillOut/HighChill/API_Faiss/MetaClip_FastAPI.py", line 148, in <module>
+    metaclip = MetaCLIP_Encoder()
+  File "/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/encoder_metaclip.py", line 15, in __init__
+    self.model = AutoModel.from_pretrained(model_id, torch_dtype=torch.float16, cache_dir=cache_dir).to(self.device)
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/transformers/modeling_utils.py", line 2905, in to
+    return super().to(*args, **kwargs)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1174, in to
+    return self._apply(convert)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 780, in _apply
+    module._apply(fn)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 780, in _apply
+    module._apply(fn)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 780, in _apply
+    module._apply(fn)
+  [Previous line repeated 3 more times]
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 805, in _apply
+    param_applied = fn(param)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1160, in convert
+    return t.to(
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 23.68 GiB of which 13.19 MiB is free. Process 3896590 has 362.89 MiB memory in use. Process 3896177 has 362.89 MiB memory in use. Process 848598 has 15.44 GiB memory in use. Process 984448 has 3.06 GiB memory in use. Process 1301562 has 1.17 GiB memory in use. Process 1357638 has 2.10 GiB memory in use. Including non-PyTorch memory, this process has 1.07 GiB memory in use. Of the allocated memory 873.32 MiB is allocated by PyTorch, and 18.68 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[2025-11-07 16:30:40 +0700] [1357648] [INFO] Worker exiting (pid: 1357648)
+[2025-11-07 16:30:41 +0700] [1357548] [ERROR] Worker (pid:1357648) exited with code 3
+[2025-11-07 16:30:41 +0700] [1357548] [ERROR] Worker (pid:1357606) was sent SIGTERM!
+[2025-11-07 16:30:41 +0700] [1357548] [ERROR] Worker (pid:1357679) was sent SIGTERM!
+[2025-11-07 16:30:41 +0700] [1357548] [ERROR] Worker (pid:1357618) was sent SIGTERM!
+[2025-11-07 16:30:41 +0700] [1357548] [ERROR] Worker (pid:1357674) was sent SIGTERM!
+[2025-11-07 16:30:41 +0700] [1357548] [ERROR] Worker (pid:1357638) exited with code 3
+Traceback (most recent call last):
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/arbiter.py", line 208, in run
+    self.sleep()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/arbiter.py", line 359, in sleep
+    ready = select.select([self.PIPE[0]], [], [], 1.0)
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/arbiter.py", line 241, in handle_chld
+    self.reap_workers()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/arbiter.py", line 529, in reap_workers
+    raise HaltServer(reason, self.WORKER_BOOT_ERROR)
+gunicorn.errors.HaltServer: <HaltServer 'Worker failed to boot.' 3>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/aiclub02/micromamba/envs/lavis/bin/gunicorn", line 8, in <module>
+    sys.exit(run())
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/app/wsgiapp.py", line 66, in run
+    WSGIApplication("%(prog)s [OPTIONS] [APP_MODULE]", prog=prog).run()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/app/base.py", line 235, in run
+    super().run()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/app/base.py", line 71, in run
+    Arbiter(self).run()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/arbiter.py", line 228, in run
+    self.halt(reason=inst.reason, exit_status=inst.exit_status)
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/arbiter.py", line 341, in halt
+    self.stop()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/arbiter.py", line 395, in stop
+    time.sleep(0.1)
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/arbiter.py", line 241, in handle_chld
+    self.reap_workers()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/arbiter.py", line 529, in reap_workers
+    raise HaltServer(reason, self.WORKER_BOOT_ERROR)
+gunicorn.errors.HaltServer: <HaltServer 'Worker failed to boot.' 3>

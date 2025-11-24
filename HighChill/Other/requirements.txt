@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+numpy
+tqdm
+faiss-cpu
+pillow
+flask
+deep-translator
+transformers
+requests
+grequests
+torch

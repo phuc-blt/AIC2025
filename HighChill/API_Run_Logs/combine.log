@@ -1,0 +1,7 @@
+[2025-09-25 20:20:07 +0700] [396712] [INFO] Starting gunicorn 23.0.0
+[2025-09-25 20:20:07 +0700] [396712] [INFO] Listening at: http://0.0.0.0:8597 (396712)
+[2025-09-25 20:20:07 +0700] [396712] [INFO] Using worker: uvicorn.workers.UvicornWorker
+[2025-09-25 20:20:07 +0700] [396786] [INFO] Booting worker with pid: 396786
+[2025-09-25 20:20:08 +0700] [396786] [INFO] Started server process [396786]
+[2025-09-25 20:20:08 +0700] [396786] [INFO] Waiting for application startup.
+[2025-09-25 20:20:08 +0700] [396786] [INFO] Application startup complete.

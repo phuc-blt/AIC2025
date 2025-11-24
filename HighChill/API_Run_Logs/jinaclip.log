@@ -1,0 +1,12 @@
+[2025-09-25 20:20:07 +0700] [396711] [INFO] Starting gunicorn 23.0.0
+[2025-09-25 20:20:07 +0700] [396711] [ERROR] Connection in use: ('0.0.0.0', 8595)
+[2025-09-25 20:20:07 +0700] [396711] [ERROR] connection to ('0.0.0.0', 8595) failed: [Errno 98] Address already in use
+[2025-09-25 20:20:08 +0700] [396711] [ERROR] Connection in use: ('0.0.0.0', 8595)
+[2025-09-25 20:20:08 +0700] [396711] [ERROR] connection to ('0.0.0.0', 8595) failed: [Errno 98] Address already in use
+[2025-09-25 20:20:09 +0700] [396711] [ERROR] Connection in use: ('0.0.0.0', 8595)
+[2025-09-25 20:20:09 +0700] [396711] [ERROR] connection to ('0.0.0.0', 8595) failed: [Errno 98] Address already in use
+[2025-09-25 20:20:10 +0700] [396711] [ERROR] Connection in use: ('0.0.0.0', 8595)
+[2025-09-25 20:20:10 +0700] [396711] [ERROR] connection to ('0.0.0.0', 8595) failed: [Errno 98] Address already in use
+[2025-09-25 20:20:11 +0700] [396711] [ERROR] Connection in use: ('0.0.0.0', 8595)
+[2025-09-25 20:20:11 +0700] [396711] [ERROR] connection to ('0.0.0.0', 8595) failed: [Errno 98] Address already in use
+[2025-09-25 20:20:12 +0700] [396711] [ERROR] Can't connect to ('0.0.0.0', 8595)

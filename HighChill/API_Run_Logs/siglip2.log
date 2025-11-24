@@ -1,0 +1,57 @@
+[2025-09-25 20:14:48 +0700] [381685] [INFO] Starting gunicorn 23.0.0
+[2025-09-25 20:14:48 +0700] [381685] [INFO] Listening at: http://0.0.0.0:8596 (381685)
+[2025-09-25 20:14:48 +0700] [381685] [INFO] Using worker: uvicorn.workers.UvicornWorker
+[2025-09-25 20:14:48 +0700] [381754] [INFO] Booting worker with pid: 381754
+2025-09-25 20:14:53,652 | INFO | Building FAISS index...
+2025-09-25 20:14:53,676 | INFO | Detected embedding size: 1152
+Adding features to index:   0%|          | 0/1478 [00:00<?, ?it/s]Adding features to index:   1%|          | 11/1478 [00:00<00:16, 88.94it/s]Adding features to index:   2%|▏         | 34/1478 [00:00<00:10, 143.91it/s]Adding features to index:   4%|▍         | 64/1478 [00:00<00:06, 205.78it/s]Adding features to index:   6%|▌         | 86/1478 [00:00<00:09, 141.16it/s]Adding features to index:  13%|█▎        | 189/1478 [00:00<00:03, 369.37it/s]Adding features to index:  16%|█▌        | 237/1478 [00:01<00:05, 225.19it/s]Adding features to index:  18%|█▊        | 273/1478 [00:01<00:05, 215.09it/s]Adding features to index:  25%|██▍       | 363/1478 [00:01<00:03, 335.65it/s]Adding features to index:  28%|██▊       | 411/1478 [00:01<00:03, 317.15it/s]Adding features to index:  33%|███▎      | 484/1478 [00:01<00:02, 398.97it/s]Adding features to index:  36%|███▌      | 535/1478 [00:02<00:05, 171.33it/s]Adding features to index:  44%|████▎     | 645/1478 [00:02<00:03, 277.06it/s]Adding features to index:  48%|████▊     | 705/1478 [00:02<00:02, 270.44it/s]Adding features to index:  51%|█████     | 754/1478 [00:02<00:02, 262.26it/s]Adding features to index:  58%|█████▊    | 853/1478 [00:03<00:01, 372.10it/s]Adding features to index:  62%|██████▏   | 912/1478 [00:03<00:01, 321.35it/s]Adding features to index:  69%|██████▊   | 1016/1478 [00:04<00:02, 180.00it/s]Adding features to index:  71%|███████   | 1053/1478 [00:04<00:02, 191.57it/s]Adding features to index:  74%|███████▎  | 1088/1478 [00:04<00:01, 202.65it/s]Adding features to index:  76%|███████▌  | 1121/1478 [00:04<00:01, 213.97it/s]Adding features to index:  83%|████████▎ | 1232/1478 [00:04<00:00, 352.32it/s]Adding features to index:  87%|████████▋ | 1287/1478 [00:04<00:00, 336.31it/s]Adding features to index:  96%|█████████▌| 1419/1478 [00:05<00:00, 515.83it/s]Adding features to index: 100%|██████████| 1478/1478 [00:05<00:00, 290.11it/s]
+[2025-09-25 20:15:08 +0700] [381754] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/arbiter.py", line 608, in spawn_worker
+    worker.init_process()
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/uvicorn/workers.py", line 75, in init_process
+    super().init_process()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/workers/base.py", line 135, in init_process
+    self.load_wsgi()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/workers/base.py", line 147, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/gunicorn/util.py", line 370, in import_app
+    mod = importlib.import_module(module)
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1014, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 991, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 975, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 671, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/workspace/competitions/AIC_2025/SIU_ChillOut/Loopy/API/faiss/SigLIP_2.py", line 155, in <module>
+    sigLIP2 = SigLIP2Encoder()
+  File "/workspace/competitions/AIC_2025/SIU_ChillOut/phuc/Models/siglip2_encoder.py", line 15, in __init__
+    self.model = AutoModel.from_pretrained(model_id).to(self.device).eval()
+  File "/home/aiclub02/micromamba/envs/lavis/lib/python3.8/site-packages/transformers/modeling_utils.py", line 2905, in to
+    return super().to(*args, **kwargs)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1174, in to
+    return self._apply(convert)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 780, in _apply
+    module._apply(fn)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 780, in _apply
+    module._apply(fn)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 780, in _apply
+    module._apply(fn)
+  [Previous line repeated 3 more times]
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 805, in _apply
+    param_applied = fn(param)
+  File "/home/aiclub02/.local/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1160, in convert
+    return t.to(
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 23.68 GiB of which 16.81 MiB is free. Process 1715968 has 365.82 MiB memory in use. Process 3770701 has 365.82 MiB memory in use. Process 465078 has 8.33 GiB memory in use. Process 467389 has 7.55 GiB memory in use. Process 3399954 has 3.88 GiB memory in use. Process 3672906 has 946.00 MiB memory in use. Including non-PyTorch memory, this process has 2.15 GiB memory in use. Of the allocated memory 1.72 GiB is allocated by PyTorch, and 243.39 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[2025-09-25 20:15:08 +0700] [381754] [INFO] Worker exiting (pid: 381754)
+[2025-09-25 20:15:15 +0700] [381685] [ERROR] Worker (pid:381754) exited with code 3
+[2025-09-25 20:15:15 +0700] [381685] [ERROR] Shutting down: Master
+[2025-09-25 20:15:15 +0700] [381685] [ERROR] Reason: Worker failed to boot.

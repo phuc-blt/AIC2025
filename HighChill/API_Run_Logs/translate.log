@@ -1,0 +1,28 @@
+[2025-09-25 20:14:48 +0700] [381688] [INFO] Starting gunicorn 23.0.0
+[2025-09-25 20:14:48 +0700] [381688] [INFO] Listening at: http://0.0.0.0:8598 (381688)
+[2025-09-25 20:14:48 +0700] [381688] [INFO] Using worker: uvicorn.workers.UvicornWorker
+[2025-09-25 20:14:48 +0700] [381751] [INFO] Booting worker with pid: 381751
+[2025-09-25 20:14:48 +0700] [381752] [INFO] Booting worker with pid: 381752
+[2025-09-25 20:14:48 +0700] [381764] [INFO] Booting worker with pid: 381764
+[2025-09-25 20:14:48 +0700] [381763] [INFO] Booting worker with pid: 381763
+[2025-09-25 20:14:48 +0700] [381774] [INFO] Booting worker with pid: 381774
+[2025-09-25 20:14:49 +0700] [381752] [INFO] Started server process [381752]
+[2025-09-25 20:14:49 +0700] [381752] [INFO] Waiting for application startup.
+[2025-09-25 20:14:49 +0700] [381752] [INFO] Application startup complete.
+[2025-09-25 20:14:49 +0700] [381751] [INFO] Started server process [381751]
+[2025-09-25 20:14:49 +0700] [381751] [INFO] Waiting for application startup.
+[2025-09-25 20:14:49 +0700] [381751] [INFO] Application startup complete.
+[2025-09-25 20:14:50 +0700] [381774] [INFO] Started server process [381774]
+[2025-09-25 20:14:50 +0700] [381774] [INFO] Waiting for application startup.
+[2025-09-25 20:14:50 +0700] [381774] [INFO] Application startup complete.
+[2025-09-25 20:14:50 +0700] [381763] [INFO] Started server process [381763]
+[2025-09-25 20:14:50 +0700] [381763] [INFO] Waiting for application startup.
+[2025-09-25 20:14:50 +0700] [381763] [INFO] Application startup complete.
+[2025-09-25 20:14:50 +0700] [381764] [INFO] Started server process [381764]
+[2025-09-25 20:14:50 +0700] [381764] [INFO] Waiting for application startup.
+[2025-09-25 20:14:50 +0700] [381764] [INFO] Application startup complete.
+2025-09-25 20:18:51,036 | INFO | Text: quầy số 5, có biển hiệu là "văn hóa, khoa học, thông tin" | Translated: Counter No. 5, with signs of "Culture, Science, Information" | Response_time: 0.3293s
+2025-09-25 20:18:57,072 | INFO | Text: quầy số 5, có biển hiệu là "văn hóa, khoa học, thông tin" | Translated: Counter No. 5, with signs of "Culture, Science, Information" | Response_time: 2.3459s
+2025-09-25 20:19:03,974 | INFO | Text: quầy số 5, có biển hiệu là "văn hóa, khoa học, thông tin" | Translated: Counter No. 5, with signs of "Culture, Science, Information" | Response_time: 0.2873s
+2025-09-25 20:19:06,359 | INFO | Text: quầy số 5, có biển hiệu là "văn hóa, khoa học, thông tin" | Translated: Counter No. 5, with signs of "Culture, Science, Information" | Response_time: 0.3226s
+2025-09-25 20:19:20,700 | INFO | Text: mèo | Translated: cat | Response_time: 0.4128s

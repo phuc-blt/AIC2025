@@ -1,0 +1,207 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background-color: #fff; 
+}
+
+.model-options {
+    display: flex;
+    flex-direction: column; 
+}
+
+input[type="submit"], .w3-btn {
+    height: 40px;
+    padding: 0 15px; 
+}
+
+.form-check-input {
+    width: 20px; 
+    height: 20px; 
+}
+.frame-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+.frame-item button {
+    margin-left: 5px;
+    padding: 2px 6px;
+    cursor: pointer;
+}
+
+img {
+    border: 1px solid #ff0000;
+    border-radius: 4px;
+    padding: 5px;
+    width: 100%;
+    max-width: 234px;
+    height: auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.5);
+    transform: scale(1.8);
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 150px;
+    z-index: 1001;
+}
+
+.form-control {
+    flex: 1;
+    margin-bottom: 10px;
+}
+
+.input-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.flex-options {
+    display: flex;
+    justify-content: space-evenly; 
+    gap: 10px; 
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#query_table {
+    width: 100%;
+    text-align: center;
+}
+
+.text-field-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.body {
+    margin-top: 60px; 
+}
+
+.model-options input.form-check-input {
+    margin-right: 5px;
+}
+.model-options label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px; 
+    font-size: 14px; 
+}
+.model-options input[type="radio"],
+.model-options input[type="checkbox"] {
+    height: 20px;
+    width: 20px;
+    margin-right: 5px;
+}
+
+.hidden-bar {
+    position: fixed;
+    top: 50%;  
+    right: -250px;
+    width: 250px;
+    height: auto;
+    background-color: #fff;
+    color: #fff;
+    transition: 0.01s;
+    z-index: 999;
+    padding: 20px;
+    box-sizing: border-box;
+    margin-top: 10px;
+}
+
+#toggleButton {
+    position: fixed;
+    top: 50%;  
+    right: 0; 
+    transform: translateY(-50%); 
+    z-index: 1000;
+    background-color: #20dfaffd;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: 0.01s;
+}
+
+.hidden-bar.open {
+    right: 0;  
+}
+
+#toggleButton.open {
+    right: 250px; 
+}
+
+.input-row {
+    margin-bottom: 2px;
+}
+
+.text-field-container {
+    display: flex;
+    flex-direction: column;  
+    gap: 2px; 
+}
+
+.frames-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.frame-thumbnail {
+    cursor: pointer;
+    margin: 5px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+}
+
+.frame-thumbnail:hover {
+    border-color: #ff0000;
+}
+
+#adjacentFramesContainer {
+    display: flex;
+    overflow-x: scroll;
+    white-space: nowrap;
+}
+
+.frame-thumbnail {
+    margin: 5px;
+    cursor: pointer;
+}
+
+.frame-wrapper {
+    display: inline-block;
+    margin: 10px;
+    text-align: center;
+}
+
+.frame-name {
+    margin-top: 5px;
+    font-size: 12px;
+    color: #333;
+}
+
+#videoModal .modal-dialog {
+    max-width: 50%; 
+    width: auto;
+}
+
+#videoModal .modal-content {
+    max-height: 90vh; /* 90% chiều cao màn hình */
+    overflow-y: auto; /* Cho phép scroll nếu nội dung vượt quá */
+}

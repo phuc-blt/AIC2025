@@ -1,0 +1,14 @@
+Manifest-Version: 1.0
+Extension-Name: org.apache.lucene
+Implementation-Vendor: The Apache Software Foundation
+Implementation-Title: org.apache.lucene
+Implementation-Version: 9.4.1-SNAPSHOT (not a git checkout) [snapshot bu
+ ild, details omitted]
+Specification-Vendor: The Apache Software Foundation
+Specification-Version: 9.4.1
+Specification-Title: Lucene Search Engine: misc
+X-Compile-Source-JDK: 11
+X-Compile-Target-JDK: 11
+X-Build-JDK: 11.0.15 (Private Build 11.0.15+10-Ubuntu-0ubuntu0.20.04.1)
+X-Build-OS: Linux amd64 5.4.0-99-generic
+
